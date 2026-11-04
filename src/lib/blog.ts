@@ -1,9 +1,6 @@
 import type { MDXContent } from "mdx/types";
 
-import * as boringFrontendArchitecture from "@/content/blog/boring-frontend-architecture.mdx";
 import * as ollamaUsbLocalLlm from "@/content/blog/ollama-usb-4gb-local-llm.mdx";
-import * as reactPrReviewChecklist from "@/content/blog/react-pr-review-checklist.mdx";
-import * as serverComponentsTeamBoundaries from "@/content/blog/server-components-team-boundaries.mdx";
 
 export type BlogPostMeta = {
   /** Post title, used in the `<title>`, headings, RSS and structured data. */
@@ -38,10 +35,7 @@ export type BlogPost = BlogPostMeta & {
  * `src/content/blog`.
  */
 const registry: Record<string, BlogPostModule> = {
-  "boring-frontend-architecture": boringFrontendArchitecture,
   "ollama-usb-4gb-local-llm": ollamaUsbLocalLlm,
-  "react-pr-review-checklist": reactPrReviewChecklist,
-  "server-components-team-boundaries": serverComponentsTeamBoundaries,
 };
 
 /** Published posts, newest first. */

@@ -63,9 +63,9 @@ export default function HomePage() {
           </p>
 
           <h1 className="mt-6 max-w-2xl font-heading text-4xl font-semibold leading-[1.08] tracking-tight text-ink sm:text-5xl">
-            I build web platforms, then write down{" "}
+            I build web platforms. The writing is{" "}
             <span className="text-gradient-green italic">
-              what actually worked
+              where the decisions live
             </span>
             .
           </h1>
@@ -76,9 +76,9 @@ export default function HomePage() {
             real deadlines and real teams.
           </p>
           <p className="mt-3 max-w-2xl text-[15px] leading-7 text-ink-soft">
-            This is where I publish the notes that don&apos;t fit in a commit
-            message: architecture decisions, review habits, developer tooling,
-            and the occasional local model running off a USB stick.
+            Architecture decisions, review habits, developer tooling and the
+            occasional local model running off a USB stick — the reasoning that
+            doesn&apos;t fit in a commit message.
           </p>
 
           <div className="mt-7 flex flex-wrap items-center gap-3">
