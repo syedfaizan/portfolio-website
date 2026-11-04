@@ -219,7 +219,7 @@ export default function HomePage() {
               The timelines, the projects and the receipts.
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-ink-soft">
-              The résumé has the timelines, project details, education and the
+              The resume has the timelines, project details, education and the
               tools I actually use — the longer version of the story.
             </p>
           </div>
@@ -227,7 +227,7 @@ export default function HomePage() {
             href="/resume"
             className="btn-primary shrink-0 rounded-lg px-5 py-2.5 text-sm font-medium"
           >
-            Open the résumé →
+            Open the resume →
           </Link>
         </div>
 

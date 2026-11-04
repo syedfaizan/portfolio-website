@@ -11,11 +11,11 @@ export function SiteNav() {
   const onPortfolio = isResume || isList;
 
   // The section anchors only exist on the two portfolio layouts, so from any
-  // other page they have to point at the résumé first.
+  // other page they have to point at the resume first.
   const sectionHref = (hash: string) => (onPortfolio ? hash : `/resume${hash}`);
 
   const navLinks = [
-    { href: "/resume", label: "Résumé" },
+    { href: "/resume", label: "Resume" },
     { href: sectionHref("#projects"), label: "Work" },
     { href: sectionHref("#resume"), label: "Experience" },
     { href: "/blog", label: "Blog" },
@@ -81,11 +81,11 @@ export function SiteNav() {
                 onPortfolio ? "text-ink" : "text-ink-soft"
               }`}
             >
-              Résumé
+              Resume
             </Link>
           </div>
 
-          {/* The layout switch only makes sense on the two résumé layouts. */}
+          {/* The layout switch only makes sense on the two resume layouts. */}
           {onPortfolio ? (
             <div className="hidden items-center gap-0.5 rounded-lg border border-line p-0.5 font-label text-[11px] lg:flex">
               <Link

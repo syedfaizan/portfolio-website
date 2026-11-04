@@ -5,21 +5,21 @@ import personalInfo from "@/app/personal-info.json";
 import { SocialLinks } from "@/app/components/social-links";
 
 export const metadata: Metadata = {
-  title: { absolute: "Résumé — Syed Faizan | Technical Lead" },
+  title: { absolute: "Resume — Syed Faizan | Technical Lead" },
   description:
-    "The full résumé of Syed Faizan: 11.5 years building React.js, Next.js, TypeScript and Node.js platforms, with selected projects, experience and skills.",
+    "The full resume of Syed Faizan: 11.5 years building React.js, Next.js, TypeScript and Node.js platforms, with selected projects, experience and skills.",
   alternates: { canonical: "/resume" },
   openGraph: {
     type: "website",
     url: "/resume",
     siteName: "Syed Faizan — Portfolio",
-    title: "Résumé — Syed Faizan | Technical Lead",
+    title: "Resume — Syed Faizan | Technical Lead",
     description:
       "Selected projects, 11.5 years of engineering experience, tech stack, education and publications.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Résumé — Syed Faizan | Technical Lead",
+    title: "Resume — Syed Faizan | Technical Lead",
     description:
       "Selected projects, 11.5 years of engineering experience, tech stack, education and publications.",
   },

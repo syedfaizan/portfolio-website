@@ -6,9 +6,9 @@ Built with **Next.js 16** (App Router) and **Tailwind CSS v4**.
 
 ## Views
 
-- `/` — Lightweight intro: who I am, what I write about, latest posts, and a link to the résumé
-- `/resume` — Grid (bento) résumé layout
-- `/list` — Classic list/timeline résumé layout
+- `/` — Lightweight intro: who I am, what I write about, latest posts, and a link to the resume
+- `/resume` — Grid (bento) resume layout
+- `/list` — Classic list/timeline resume layout
 
 ## Content
 

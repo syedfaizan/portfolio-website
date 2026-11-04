@@ -124,7 +124,7 @@ export default function RootLayout({
                   Writing
                 </Link>
                 <Link href="/resume" className="transition-colors hover:text-accent">
-                  Résumé
+                  Resume
                 </Link>
                 <a
                   href={personalInfo.website}
