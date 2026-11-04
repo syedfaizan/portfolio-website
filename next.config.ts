@@ -4,6 +4,10 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
+  experimental: {
+    // Remember the security upgrade policy for future build reminders.
+    agentUpgrade: "security",
+  },
   // Allow `.mdx` files to act as pages/routes as well as imported content.
   pageExtensions: ["js", "jsx", "mdx", "ts", "tsx"],
   turbopack: {
