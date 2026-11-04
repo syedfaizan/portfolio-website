@@ -16,9 +16,9 @@ export function SiteNav() {
 
   const navLinks = [
     { href: "/resume", label: "Resume" },
-    { href: sectionHref("#projects"), label: "Work" },
+    { href: sectionHref("#projects"), label: "Projects" },
     { href: sectionHref("#resume"), label: "Experience" },
-    { href: "/blog", label: "Blog" },
+    { href: "/blog", label: "Articles" },
     { href: "/contact", label: "Contact" },
   ];
 
@@ -72,7 +72,7 @@ export function SiteNav() {
                 isActive("/blog") ? "text-ink" : "text-ink-soft"
               }`}
             >
-              Blog
+              Articles
             </Link>
             <Link
               href="/resume"
@@ -117,7 +117,7 @@ export function SiteNav() {
             href="/contact"
             className="btn-primary hidden rounded-lg px-3.5 py-1.5 text-xs font-medium sm:inline-flex"
           >
-            Hire Me
+            Get in touch
           </Link>
         </div>
       </div>

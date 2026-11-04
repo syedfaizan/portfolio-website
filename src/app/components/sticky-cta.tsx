@@ -18,7 +18,7 @@ export function StickyCta() {
             Open to work
           </p>
           <p className="truncate text-xs text-ink-soft">
-            Let&apos;s talk about your team
+            Technical Lead · Bengaluru, India
           </p>
         </div>
         <a
@@ -32,7 +32,7 @@ export function StickyCta() {
           href="/contact"
           className="btn-primary shrink-0 rounded-lg px-4 py-2 text-xs font-medium"
         >
-          Hire me
+          Contact
         </Link>
       </div>
     </div>

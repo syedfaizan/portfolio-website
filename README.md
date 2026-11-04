@@ -1,12 +1,12 @@
 # Syed Faizan — Portfolio
 
-Personal portfolio of **Syed Faizan**, a Technical Lead specialising in full-stack JavaScript (React.js, Next.js, TypeScript, Node.js) with 11.5+ years of experience building scalable platforms for e-commerce, media, and enterprise clients.
+Personal portfolio of **Syed Faizan**, a Technical Lead specialising in full-stack JavaScript (React.js, Next.js, TypeScript, Node.js) with 11.5 years of experience building web platforms for e-commerce, media and enterprise clients.
 
 Built with **Next.js 16** (App Router) and **Tailwind CSS v4**.
 
 ## Views
 
-- `/` — Lightweight intro: who I am, what I write about, latest posts, and a link to the resume
+- `/` — Lightweight intro: who I am, what I write about, latest articles, and a link to the resume
 - `/resume` — Grid (bento) resume layout
 - `/list` — Classic list/timeline resume layout
 

@@ -6,10 +6,10 @@ import { formatPostDate, getAllTags, posts } from "@/lib/blog";
 import { SITE_URL } from "@/lib/site";
 
 const description =
-  "Syed Faizan is a technical lead with 11.5 years in React, Next.js, TypeScript and Node.js. Notes on architecture, developer tooling and local AI.";
+  "Syed Faizan is a Technical Lead with 11.5 years of experience in React, Next.js, TypeScript and Node.js. Articles on architecture, tooling and local models.";
 
 export const metadata: Metadata = {
-  title: { absolute: "Syed Faizan — Technical Lead & Frontend Engineer" },
+  title: { absolute: "Syed Faizan — Technical Lead" },
   description,
   alternates: {
     canonical: "/",
@@ -19,12 +19,12 @@ export const metadata: Metadata = {
     type: "website",
     url: "/",
     siteName: "Syed Faizan — Portfolio",
-    title: "Syed Faizan — Technical Lead & Frontend Engineer",
+    title: "Syed Faizan — Technical Lead",
     description,
   },
   twitter: {
     card: "summary_large_image",
-    title: "Syed Faizan — Technical Lead & Frontend Engineer",
+    title: "Syed Faizan — Technical Lead",
     description,
   },
 };
@@ -63,22 +63,20 @@ export default function HomePage() {
           </p>
 
           <h1 className="mt-6 max-w-2xl font-heading text-4xl font-semibold leading-[1.08] tracking-tight text-ink sm:text-5xl">
-            I build web platforms. The writing is{" "}
+            I build web platforms. I write about the{" "}
             <span className="text-gradient-green italic">
-              where the decisions live
-            </span>
-            .
+              engineering decisions
+            </span>{" "}
+            behind them.
           </h1>
 
           <p className="mt-6 max-w-2xl text-[15px] leading-7 text-ink-soft md:text-base">
-            11.5 years of React, Next.js, TypeScript and Node.js — mostly on
-            e-commerce and media platforms that had to survive real traffic,
-            real deadlines and real teams.
+            11.5 years with React, Next.js, TypeScript and Node.js, mostly on
+            e-commerce and media platforms for clients in the UAE and India.
           </p>
           <p className="mt-3 max-w-2xl text-[15px] leading-7 text-ink-soft">
-            Architecture decisions, review habits, developer tooling and the
-            occasional local model running off a USB stick — the reasoning that
-            doesn&apos;t fit in a commit message.
+            Articles cover architecture, code review, developer tooling and
+            local language models.
           </p>
 
           <div className="mt-7 flex flex-wrap items-center gap-3">
@@ -86,13 +84,13 @@ export default function HomePage() {
               href="/blog"
               className="btn-primary rounded-lg px-5 py-2.5 text-sm font-medium"
             >
-              Read the writing
+              Read articles
             </Link>
             <Link
               href="/contact"
               className="btn-outline rounded-lg px-5 py-2.5 text-sm font-medium"
             >
-              Get in touch
+              Contact
             </Link>
           </div>
 
@@ -114,7 +112,7 @@ export default function HomePage() {
             </div>
             <div>
               <dt className="font-label text-[10px] uppercase tracking-wide text-muted">
-                Based in
+                Location
               </dt>
               <dd className="mt-0.5 text-ink">{personalInfo.location}</dd>
             </div>
@@ -123,14 +121,16 @@ export default function HomePage() {
                 Focus
               </dt>
               <dd className="mt-0.5 text-ink">
-                Frontend architecture · Node.js · local AI
+                Frontend architecture · Node.js · local models
               </dd>
             </div>
             <div>
               <dt className="font-label text-[10px] uppercase tracking-wide text-muted">
                 Status
               </dt>
-              <dd className="mt-0.5 text-ink">Open to senior and lead roles</dd>
+              <dd className="mt-0.5 text-ink">
+                Open to Technical Lead and senior engineering roles
+              </dd>
             </div>
           </dl>
           <div className="mt-5 border-t border-line pt-4">
@@ -148,17 +148,17 @@ export default function HomePage() {
         <div className="flex flex-wrap items-end justify-between gap-3">
           <div>
             <p className="font-label text-[11px] uppercase tracking-[0.22em] text-accent">
-              Writing
+              Articles
             </p>
             <h2 className="mt-2 font-heading text-2xl font-semibold tracking-tight text-ink sm:text-3xl">
-              Latest notes
+              Latest articles
             </h2>
           </div>
           <Link
             href="/blog"
             className="font-label text-xs text-accent transition-colors hover:text-accent-deep"
           >
-            All posts →
+            All articles →
           </Link>
         </div>
 
@@ -213,31 +213,30 @@ export default function HomePage() {
         <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
           <div className="max-w-xl">
             <p className="font-label text-[11px] uppercase tracking-[0.22em] text-accent">
-              The full story
+              Resume
             </p>
             <h2 className="mt-3 font-heading text-2xl font-semibold tracking-tight text-ink sm:text-3xl">
-              The timelines, the projects and the receipts.
+              Experience and projects
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-ink-soft">
-              The resume has the timelines, project details, education and the
-              tools I actually use — the longer version of the story.
+              Full work history, selected projects, education and tools.
             </p>
           </div>
           <Link
             href="/resume"
             className="btn-primary shrink-0 rounded-lg px-5 py-2.5 text-sm font-medium"
           >
-            Open the resume →
+            View resume →
           </Link>
         </div>
 
         <p className="mt-6 font-label text-[11px] text-muted">
-          Prefer the classic single-column view?{" "}
+          Switch to{" "}
           <Link
             href="/list"
             className="text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-accent-deep"
           >
-            Open the list layout
+            list view
           </Link>
           .
         </p>

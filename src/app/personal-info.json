@@ -9,31 +9,31 @@
   "projects": [
     {
       "title": "Rivoli Digital Commerce Platform",
-      "description": "Vue/Nuxt frontend with NestJS and GraphQL services on Commercetools for a major UAE retail client. Redesigned platform achieved GTmetrix B grade and integrated Tabby, Tamara, and Apple Pay payment gateways.",
+      "description": "Vue/Nuxt frontend with NestJS and GraphQL services on Commercetools for Rivoli Digital, a UAE retailer. The redesign achieved a GTmetrix B grade and integrated Tabby, Tamara and Apple Pay.",
       "tags": ["Vue.js", "Nuxt.js", "NestJS", "GraphQL", "Commercetools", "TypeScript"],
       "link": "https://www.rivolishop.com"
     },
     {
-      "title": "Raena B2B eCommerce Platform",
-      "description": "Full-stack B2B e-commerce platform simplifying order placement for retailers. Built from scratch with React.js, Next.js, Node.js, Express, and MongoDB to manage complex inventory and delivery workflows.",
+      "title": "Raena B2B E-commerce Platform",
+      "description": "B2B e-commerce platform built from scratch with React.js, Next.js, Node.js, Express and MongoDB. Retailers use it to place orders and manage inventory and delivery workflows.",
       "tags": ["React.js", "Next.js", "Node.js", "Express", "MongoDB", "Mongoose"],
       "link": "#"
     },
     {
-      "title": "Conde Nast Ads Library",
-      "description": "Owned the ad delivery library serving Vogue, Wired, AD, and GQ. Led development of Native Recipe and Mosaic Ads components, strengthening Conde Nast's advertising portfolio.",
+      "title": "Condé Nast Ads Library",
+      "description": "Owned the ad delivery library used by Vogue, Wired, AD and GQ. Led development of the Native Recipe and Mosaic Ads components.",
       "tags": ["React.js", "Node.js", "TypeScript", "Web Components"],
       "link": "#"
     },
     {
-      "title": "eKaushal - National Skill Portal",
-      "description": "National skill-development and job portal for India's NSDC Govt initiative. Built on Node.js, AngularJS, MongoDB, and Express.js to serve job seekers across the country.",
+      "title": "eKaushal — National Skill Portal",
+      "description": "National skill-development and job portal for India's NSDC initiative. Built with Node.js, AngularJS, MongoDB and Express.js for job seekers across India.",
       "tags": ["Node.js", "AngularJS", "MongoDB", "Express.js", "Government"],
       "link": "#"
     },
     {
       "title": "News Intelligence Platform",
-      "description": "AI-powered news aggregation with story clustering, bias analysis, and real-time updates. Built with Next.js, TypeScript, and PostgreSQL to deliver intelligent content delivery.",
+      "description": "AI-powered news aggregation platform with story clustering, bias analysis and real-time updates. Built with Next.js, TypeScript and PostgreSQL.",
       "tags": ["TypeScript", "Next.js", "PostgreSQL", "AI/ML"],
       "link": "#"
     }
@@ -44,20 +44,20 @@
       "company": "NuLogic (Remote)\nClient: Rivoli Digital - https://www.rivolishop.com",
       "period": "Mar 2024 - Present",
       "achievements": [
-        "Lead a team of 2 developers building a full-stack e-commerce platform on Vue.js/Nuxt.js, NestJS, and GraphQL services on Commercetools",
+        "Lead a team of 2 developers building a full-stack e-commerce platform on Vue.js/Nuxt.js, NestJS and GraphQL services on Commercetools",
         "Improved site performance from GTmetrix Grade E to B, reducing page load times and bounce rate",
-        "Integrated Tabby, Tamara, and Apple Pay payment gateways, plus Guest Checkout and order-tracking features",
-        "Built a reusable CMS component library, cutting new-page development time for the content team"
+        "Integrated Tabby, Tamara and Apple Pay, plus guest checkout and order tracking",
+        "Built a reusable CMS component library for the content team"
       ]
     },
     {
       "role": "Software Engineer II",
-      "company": "Conde Nast, Bengaluru",
+      "company": "Condé Nast, Bengaluru",
       "period": "May 2021 - Jan 2024",
       "achievements": [
-        "Owned the Ads library powering ad delivery across Vogue, Wired, AD, GQ, and other Conde Nast titles using React.js, Node.js, and TypeScript",
-        "Contributed to Verso, the shared platform housing Conde Nast brands, enhancing its core capabilities",
-        "Led development of Native Recipe and Mosaic Ads components, strengthening Conde Nast's advertising offerings"
+        "Owned the Ads library that delivered ads across Vogue, Wired, AD, GQ and other Condé Nast titles, using React.js, Node.js and TypeScript",
+        "Contributed to Verso, the shared platform for Condé Nast brands",
+        "Led development of the Native Recipe and Mosaic Ads components"
       ]
     },
     {
@@ -65,9 +65,9 @@
       "company": "Raena PTE LTD, Bengaluru",
       "period": "Dec 2018 - May 2021",
       "achievements": [
-        "Designed and developed the Raena B2B eCommerce platform, giving retailers a streamlined way to place orders",
-        "Simplified the order process, removing complexity around last-mile delivery and inventory management",
-        "Built with React.js, Next.js, Node.js, Express.js, MongoDB, and Mongoose"
+        "Designed and developed the Raena B2B e-commerce platform for retailer order placement",
+        "Simplified ordering, last-mile delivery and inventory workflows",
+        "Built with React.js, Next.js, Node.js, Express.js, MongoDB and Mongoose"
       ]
     },
     {
@@ -75,8 +75,8 @@
       "company": "Ness Technologies, Bengaluru",
       "period": "Sep 2017 - Dec 2018",
       "achievements": [
-        "Migrated a B2B retail platform's Item Management GUI from Java servlets to Angular with REST APIs, improving performance and supplier discovery workflows",
-        "Built with Angular, TypeScript, Redux, and REST APIs on a Java backend"
+        "Migrated a B2B retail platform's item-management interface from Java servlets to Angular with REST APIs, improving performance and supplier discovery",
+        "Built with Angular, TypeScript, Redux and REST APIs on a Java backend"
       ]
     },
     {
@@ -86,7 +86,7 @@
       "achievements": [
         "Built Prestige Golfshire, a 360-degree video showcase for luxury villas",
         "Developed the Node.js backend for Connectify, a React Native app for IndiaFirst Bank's customer outreach",
-        "Developed a full-page website screenshot tool using AngularJS, Node.js, MongoDB, and AWS"
+        "Developed a full-page website screenshot tool using AngularJS, Node.js, MongoDB and AWS"
       ]
     },
     {
@@ -94,8 +94,8 @@
       "company": "CISPL, Bengaluru",
       "period": "Nov 2014 - Jan 2016",
       "achievements": [
-        "Architected and built eKaushal, a national skill-development and job portal for the Govt. of India's NSDC, serving job seekers across rural and urban India",
-        "Built on Node.js, AngularJS, MongoDB, and Express.js"
+        "Architected and built eKaushal, a national skill-development and job portal for the Government of India's NSDC, serving job seekers across rural and urban India",
+        "Built on Node.js, AngularJS, MongoDB and Express.js"
       ]
     }
   ],
@@ -129,11 +129,11 @@
     }
   ],
   "softSkills": [
-    "Technical Leadership",
+    "Team leadership",
     "Mentoring",
-    "Architecture Discussions",
-    "Cross-functional Collaboration",
-    "Stakeholder Communication",
+    "Architecture",
+    "Cross-functional work",
+    "Stakeholder communication",
     "Agile/Scrum"
   ],
   "publications": [
@@ -144,7 +144,7 @@
     },
     {
       "title": "Appsfluxus 2014",
-      "description": "1st Place - Hackathon/Competition",
+      "description": "1st place — Hackathon/Competition",
       "year": "2014"
     }
   ]

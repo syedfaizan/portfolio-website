@@ -7,7 +7,7 @@ import { SocialLinks } from "@/app/components/social-links";
 export const metadata: Metadata = {
   title: { absolute: "Resume — Syed Faizan | Technical Lead" },
   description:
-    "The full resume of Syed Faizan: 11.5 years building React.js, Next.js, TypeScript and Node.js platforms, with selected projects, experience and skills.",
+    "Resume of Syed Faizan, Technical Lead: 11.5 years with React.js, Next.js, TypeScript and Node.js, plus selected projects, experience and skills.",
   alternates: { canonical: "/resume" },
   openGraph: {
     type: "website",
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     siteName: "Syed Faizan — Portfolio",
     title: "Resume — Syed Faizan | Technical Lead",
     description:
-      "Selected projects, 11.5 years of engineering experience, tech stack, education and publications.",
+      "Selected projects, 11.5 years of experience, tech stack, education and publications.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Resume — Syed Faizan | Technical Lead",
     description:
-      "Selected projects, 11.5 years of engineering experience, tech stack, education and publications.",
+      "Selected projects, 11.5 years of experience, tech stack, education and publications.",
   },
 };
 
@@ -33,7 +33,7 @@ const facts = [
     value: personalInfo.phone,
     href: `tel:${personalInfo.phone.replace(/[^+\d]/g, "")}`,
   },
-  { label: "Availability", value: "Open to offers" },
+  { label: "Availability", value: "Open to new roles" },
 ];
 
 const featured = personalInfo.projects[0];
@@ -45,13 +45,14 @@ export default function ResumePage() {
       {/* View switcher */}
       <div className="mb-10 flex justify-end">
         <p className="text-sm text-ink-soft">
-          Prefer a list?{" "}
+          Switch to{" "}
           <Link
             href="/list"
             className="font-medium text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-accent-deep"
           >
-            Switch to the classic layout ↗
+            list view
           </Link>
+          .
         </p>
       </div>
 
@@ -60,18 +61,17 @@ export default function ResumePage() {
         <section className="panel p-8 md:col-span-4 md:p-10">
           <p className="font-label inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.22em] text-ink-soft">
             <span className="h-1.5 w-1.5 bg-accent" />
-            Available for new opportunities
+            Open to new roles
           </p>
           <h1 className="mt-6 font-heading text-3xl font-semibold tracking-tight text-ink md:text-4xl">
-            Hi, I&apos;m {personalInfo.name}.
+            {personalInfo.name}
           </h1>
           <p className="mt-2 font-label text-sm uppercase tracking-wide text-gradient-green">
-            Tech Lead · React.js · Node.js · TypeScript
+            Technical Lead · React.js · Node.js · TypeScript
           </p>
           <p className="mt-5 text-sm leading-relaxed text-ink-soft">
-            11.5 years building scalable web platforms for e-commerce, media,
-            and enterprise clients — leading teams and driving architecture
-            across the stack.
+            11.5 years building web platforms for e-commerce, media and
+            enterprise clients, leading teams and frontend architecture.
           </p>
 
           <div className="mt-7 flex flex-wrap gap-3">
@@ -79,13 +79,13 @@ export default function ResumePage() {
               href="/contact"
               className="btn-primary rounded-lg px-5 py-2.5 text-sm font-medium"
             >
-              Get in touch
+              Contact
             </Link>
             <Link
               href="#projects"
               className="btn-outline rounded-lg px-5 py-2.5 text-sm font-medium"
             >
-              View my work
+              View projects
             </Link>
           </div>
 
@@ -111,7 +111,7 @@ export default function ResumePage() {
               {personalInfo.name}
             </p>
             <p className="mt-1 font-label text-[11px] uppercase tracking-wide text-muted">
-              Technical Lead · Building scalable web experiences
+              Technical Lead · Bengaluru, India
             </p>
           </div>
         </div>
@@ -122,16 +122,15 @@ export default function ResumePage() {
             About
           </p>
           <p className="mt-4 text-sm leading-relaxed text-ink-soft">
-            Technical Lead specialising in full-stack JavaScript development
-            with deep expertise in React.js, TypeScript, Next.js, and Node.js.
-            Proven track record of leading engineering teams and delivering
-            production-grade solutions for media and e-commerce clients across
-            the UAE and India.
+            Technical Lead with 11.5 years of experience in full-stack
+            JavaScript, specialising in React.js, TypeScript, Next.js and
+            Node.js. I lead teams and build web platforms for media and
+            e-commerce clients in the UAE and India.
           </p>
           <p className="mt-3 text-sm leading-relaxed text-ink-soft">
-            Currently driving technical direction at NuLogic for a major UAE
-            retail client, having previously led the Ads library at Condé Nast
-            (Vogue, Wired, GQ) and built e-commerce platforms at Raena.
+            I currently lead development at NuLogic for Rivoli Digital, a UAE
+            retailer. Previously I led the Ads library at Condé Nast (Vogue,
+            Wired, GQ) and built e-commerce platforms at Raena.
           </p>
           <div className="mt-5 flex flex-wrap gap-2">
             {personalInfo.softSkills.map((skill) => (
@@ -201,13 +200,13 @@ export default function ResumePage() {
         <section id="projects" className="md:col-span-4">
           <div className="mb-4 flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
             <p className="font-label text-xs uppercase tracking-[0.25em] text-accent">
-              Work
+              Selected projects
             </p>
             <Link
               href="/contact"
               className="font-label text-xs text-ink-soft transition-colors hover:text-accent"
             >
-              Have a project in mind? ↗
+              Contact
             </Link>
           </div>
           <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
@@ -277,7 +276,7 @@ export default function ResumePage() {
         <section id="resume" className="md:col-span-4">
           <div className="mb-4">
             <p className="font-label text-xs uppercase tracking-[0.25em] text-accent">
-              Career
+              Work history
             </p>
             <h2 className="mt-2 font-heading text-2xl font-semibold tracking-tight text-ink">
               Experience
@@ -363,21 +362,21 @@ export default function ResumePage() {
             className="gradient-green absolute inset-x-0 top-0 h-[3px] rounded-t-[15px]"
           />
           <p className="font-label text-xs uppercase tracking-[0.25em] text-accent">
-            Contact
+            Open to work
           </p>
           <h2 className="mt-4 font-heading text-3xl font-semibold tracking-tight text-ink md:text-4xl">
-            Let&apos;s build something great
+            Contact
           </h2>
           <p className="mx-auto mt-4 max-w-md text-sm leading-relaxed text-ink-soft">
-            Currently open to new opportunities. Whether you need a technical
-            lead or a hands-on engineer, I&apos;d love to hear from you.
+            Open to Technical Lead and senior engineering roles. Email is the
+            best way to reach me.
           </p>
           <div className="mt-8 flex flex-col items-center justify-center gap-3">
             <Link
               href="/contact"
               className="btn-primary rounded-lg px-6 py-3 text-sm font-medium"
             >
-              Get in touch →
+              Contact
             </Link>
             <p className="text-xs text-muted">Replies usually within 24 hours.</p>
           </div>

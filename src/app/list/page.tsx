@@ -5,17 +5,17 @@ import { SectionHeading } from "../components/section-heading";
 import { SocialLinks } from "../components/social-links";
 
 export const metadata: Metadata = {
-  title: "Classic view — work, experience & skills",
+  title: "Experience, projects and skills",
   description:
-    "A classic single-column view of Syed Faizan's selected projects, 11.5 years of engineering experience, tech stack, education and publications.",
+    "Selected projects, 11.5 years of experience, tech stack, education and publications for Syed Faizan, Technical Lead.",
   alternates: { canonical: "/list" },
   openGraph: {
     type: "website",
     url: "/list",
     siteName: "Syed Faizan — Portfolio",
-    title: "Syed Faizan — Classic portfolio view",
+    title: "Syed Faizan — Experience, projects and skills",
     description:
-      "Syed Faizan's projects, experience, tech stack, education and publications in a classic single-column layout.",
+      "Selected projects, experience, tech stack, education and publications.",
   },
 };
 
@@ -26,13 +26,14 @@ export default function ListPage() {
       <div className="mx-auto max-w-5xl px-6">
         <div className="flex justify-end">
           <p className="text-sm text-ink-soft">
-            Prefer a grid?{" "}
+            Switch to{" "}
             <Link
               href="/resume"
               className="font-medium text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-accent-deep"
             >
-              Switch to the grid layout ↗
+              grid view
             </Link>
+            .
           </p>
         </div>
       </div>
@@ -42,16 +43,16 @@ export default function ListPage() {
         <div className="max-w-3xl">
           <p className="font-label inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.22em] text-ink-soft">
             <span className="h-1.5 w-1.5 bg-accent" />
-            Available for new opportunities
+            Open to new roles
           </p>
           <h1 className="mt-7 font-heading text-4xl font-semibold leading-[1.1] tracking-tight text-ink sm:text-5xl md:text-6xl">
-            Tech Lead building{" "}
-            <span className="text-gradient-green italic">scalable web experiences</span>.
+            Technical Lead building{" "}
+            <span className="text-gradient-green italic">web platforms</span>.
           </h1>
           <p className="mt-6 max-w-2xl text-base leading-relaxed text-ink-soft md:text-lg">
-            11.5 years crafting high-performance platforms with React.js,
-            Next.js, TypeScript, and Node.js — leading teams and driving
-            architecture for e-commerce, media, and enterprise clients.
+            11.5 years building web platforms with React.js, Next.js, TypeScript
+            and Node.js, leading teams and frontend architecture for e-commerce,
+            media and enterprise clients.
           </p>
 
           <div className="mt-9 flex flex-wrap items-center gap-3">
@@ -59,13 +60,13 @@ export default function ListPage() {
               href="/contact"
               className="btn-primary rounded-lg px-6 py-3 text-sm font-medium"
             >
-              Get in touch
+              Contact
             </Link>
             <Link
               href="#projects"
               className="btn-outline rounded-lg px-6 py-3 text-sm font-medium"
             >
-              View my work
+              View projects
             </Link>
           </div>
 
@@ -77,26 +78,24 @@ export default function ListPage() {
 
       {/* About */}
       <section id="about" className="mx-auto max-w-5xl scroll-mt-24 px-6">
-        <SectionHeading eyebrow="About" title="A little about me" />
+        <SectionHeading eyebrow="Profile" title="About" />
         <div className="mt-12 grid grid-cols-1 gap-6 lg:grid-cols-5">
           <div className="panel p-8 lg:col-span-3">
             <p className="text-[15px] leading-relaxed text-stone-700">
-              Technical Lead specialising in full-stack JavaScript development
-              with deep expertise in React.js, TypeScript, Next.js, and Node.js.
-              Proven track record of leading engineering teams and delivering
-              production-grade solutions for media and e-commerce clients across
-              the UAE and India.
+              Technical Lead with 11.5 years of experience in full-stack
+              JavaScript, specialising in React.js, TypeScript, Next.js and
+              Node.js. I lead teams and build web platforms for media and
+              e-commerce clients in the UAE and India.
             </p>
             <p className="mt-4 text-[15px] leading-relaxed text-stone-700">
-              Currently driving technical direction at NuLogic for a major UAE
-              retail client, having previously led the Ads library at Condé Nast
-              (serving Vogue, Wired, GQ) and built scalable e-commerce platforms
-              at Raena and Team Pumpkin.
+              I currently lead development at NuLogic for Rivoli Digital, a UAE
+              retailer. Previously I led the Ads library at Condé Nast (Vogue,
+              Wired, GQ) and built e-commerce platforms at Raena.
             </p>
 
             <div className="mt-7 border-t border-line pt-6">
               <p className="font-label text-[11px] uppercase tracking-[0.18em] text-muted">
-                Often found
+                Strengths
               </p>
               <div className="mt-3 flex flex-wrap gap-2">
                 {personalInfo.softSkills.map((skill) => (
@@ -143,7 +142,7 @@ export default function ListPage() {
 
       {/* Projects */}
       <section id="projects" className="mx-auto max-w-5xl scroll-mt-24 px-6">
-        <SectionHeading eyebrow="Selected work" title="Featured work" />
+        <SectionHeading eyebrow="Work" title="Selected projects" />
         <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2">
           {personalInfo.projects.map((project) => (
             <article
@@ -187,7 +186,7 @@ export default function ListPage() {
 
       {/* Experience */}
       <section id="resume" className="mx-auto max-w-4xl scroll-mt-24 px-6">
-        <SectionHeading eyebrow="Career" title="Experience" />
+        <SectionHeading eyebrow="Work history" title="Experience" />
         <div className="relative mt-12">
           <span
             aria-hidden
@@ -232,7 +231,7 @@ export default function ListPage() {
 
       {/* Education & Publications */}
       <section className="mx-auto max-w-5xl px-6">
-        <SectionHeading eyebrow="Background" title="Education & recognition" />
+        <SectionHeading eyebrow="Background" title="Education and publications" />
         <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2">
           <div className="panel p-7">
             <p className="font-label text-[11px] uppercase tracking-[0.18em] text-muted">
@@ -281,15 +280,14 @@ export default function ListPage() {
             className="gradient-green absolute inset-x-0 top-0 h-[3px] rounded-t-[15px]"
           />
           <p className="font-label text-xs uppercase tracking-[0.25em] text-accent">
-            Contact
+            Open to work
           </p>
           <h2 className="mt-4 font-heading text-3xl font-semibold tracking-tight text-ink md:text-4xl">
-            Let&apos;s build something great
+            Contact
           </h2>
           <p className="mx-auto mt-5 max-w-md text-sm leading-relaxed text-ink-soft">
-            Currently open to new opportunities and interesting challenges.
-            Whether you need a technical lead or a hands-on engineer, I&apos;d
-            love to hear from you.
+            Open to Technical Lead and senior engineering roles. Email is the
+            best way to reach me.
           </p>
 
           <div className="mt-9 flex flex-col items-center justify-center gap-3">
@@ -297,7 +295,7 @@ export default function ListPage() {
               href="/contact"
               className="btn-primary rounded-lg px-6 py-3 text-sm font-medium"
             >
-              Get in touch →
+              Contact
             </Link>
             <p className="text-xs text-muted">Replies usually within 24 hours.</p>
           </div>

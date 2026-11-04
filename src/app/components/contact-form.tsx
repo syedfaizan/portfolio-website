@@ -33,15 +33,15 @@ export function ContactForm() {
 
     const errors: FieldErrors = {};
     if (!name) {
-      errors.name = "Please tell me your name.";
+      errors.name = "Enter your name.";
     }
     if (!email) {
-      errors.email = "Please add an email so I can reply.";
+      errors.email = "Enter an email address so I can reply.";
     } else if (!EMAIL_PATTERN.test(email)) {
-      errors.email = "That email doesn't look right — please check it.";
+      errors.email = "Enter a valid email address.";
     }
     if (message.length < 10) {
-      errors.message = "Please add a little more detail (at least 10 characters).";
+      errors.message = "Enter at least 10 characters.";
     }
 
     setFieldErrors(errors);
@@ -56,7 +56,7 @@ export function ContactForm() {
     if (!WEB3FORMS_ACCESS_KEY) {
       setStatus("error");
       setFormError(
-        "The form isn't connected yet. Please email me directly at " +
+        "The form is unavailable. Email me directly at " +
           personalInfo.email +
           "."
       );
@@ -96,8 +96,8 @@ export function ContactForm() {
       setStatus("error");
       setFormError(
         error instanceof Error && error.message
-          ? `${error.message} Please try again, or email ${personalInfo.email} directly.`
-          : `Something went wrong. Please try again, or email ${personalInfo.email} directly.`
+          ? `${error.message} Try again, or email ${personalInfo.email} directly.`
+          : `Something went wrong. Try again, or email ${personalInfo.email} directly.`
       );
     }
   }
@@ -186,7 +186,7 @@ export function ContactForm() {
           htmlFor="contact-company"
           className="font-label text-[11px] uppercase tracking-[0.18em] text-muted"
         >
-          Company or role <span className="text-muted">(optional)</span>
+          Company or project <span className="text-muted">(optional)</span>
         </label>
         <input
           id="contact-company"
@@ -194,7 +194,7 @@ export function ContactForm() {
           type="text"
           autoComplete="organization"
           disabled={isSubmitting}
-          placeholder="Where are you hiring from?"
+          placeholder="Company, team or project"
           className="mt-2 w-full rounded-lg border border-line bg-card px-3.5 py-2.5 text-sm text-ink transition-colors placeholder:text-muted focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/20 disabled:opacity-60"
         />
       </div>
@@ -270,7 +270,7 @@ export function ContactForm() {
           )}
         </button>
         <p className="text-xs text-muted">
-          Replies usually within 24 hours. No spam, ever.
+          Replies usually within 24 hours.
         </p>
       </div>
     </form>

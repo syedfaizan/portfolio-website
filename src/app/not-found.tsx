@@ -5,7 +5,7 @@ import personalInfo from "./personal-info.json";
 export const metadata: Metadata = {
   title: "Page not found",
   description:
-    "That page doesn't exist. Head back to the portfolio to see Syed Faizan's work, experience and contact details.",
+    "The page you requested does not exist. View Syed Faizan's work, experience and contact details.",
 };
 
 export default function NotFound() {
@@ -15,11 +15,10 @@ export default function NotFound() {
         404
       </p>
       <h1 className="mt-4 font-heading text-4xl font-semibold tracking-tight text-ink md:text-5xl">
-        This page took a wrong turn
+        Page not found
       </h1>
       <p className="mt-4 max-w-md text-sm leading-relaxed text-ink-soft">
-        The link may be broken, or the page may have moved. Here&apos;s the way
-        back.
+        The link may be broken, or the page may have moved.
       </p>
 
       <div className="mt-8 flex flex-wrap justify-center gap-3">
@@ -33,13 +32,13 @@ export default function NotFound() {
           href="/list"
           className="btn-outline rounded-lg px-6 py-3 text-sm font-medium"
         >
-          Classic layout
+          List view
         </Link>
         <Link
           href="/contact"
           className="btn-outline rounded-lg px-6 py-3 text-sm font-medium"
         >
-          Get in touch
+          Contact
         </Link>
       </div>
 

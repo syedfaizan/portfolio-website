@@ -6,7 +6,7 @@ import { SITE_URL } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Hire Syed Faizan — Technical Lead with 11+ years in React.js, Next.js, TypeScript and Node.js. Available for senior and lead roles; replies within 24 hours.",
+    "Contact Syed Faizan, Technical Lead with 11.5 years in React.js, Next.js, TypeScript and Node.js. Open to Technical Lead and senior engineering roles.",
   alternates: { canonical: "/contact" },
   openGraph: {
     type: "website",
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     siteName: `${personalInfo.name} — Portfolio`,
     title: `Contact ${personalInfo.name}`,
     description:
-      "Hire Syed Faizan — Technical Lead with 11+ years in React.js, Next.js, TypeScript and Node.js.",
+      "Contact Syed Faizan, Technical Lead with 11.5 years in React.js, Next.js, TypeScript and Node.js.",
   },
 };
 
@@ -29,14 +29,14 @@ export default function ContactPage() {
 
         <p className="font-label inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.22em] text-ink-soft">
           <span className="h-1.5 w-1.5 bg-accent" />
-          Available for new opportunities
+          Open to new roles
         </p>
         <h1 className="mt-5 font-heading text-3xl font-semibold tracking-tight text-ink md:text-4xl">
-          Let&apos;s build something great
+          Contact
         </h1>
         <p className="mt-4 max-w-xl text-sm leading-relaxed text-ink-soft">
-          Tell me about the role, team or project. I read every message and reply
-          within 24 hours — or reach me directly using the details below.
+          For roles, projects or general enquiries, use the form below or email
+          me directly.
         </p>
 
         <div className="mt-8">
@@ -73,7 +73,7 @@ export default function ContactPage() {
         </div>
         <div className="panel p-5">
           <dt className="font-label text-[11px] uppercase tracking-[0.18em] text-muted">
-            Based in
+            Location
           </dt>
           <dd className="mt-1 text-sm font-medium text-ink">
             {personalInfo.location}

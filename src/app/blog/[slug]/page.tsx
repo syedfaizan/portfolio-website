@@ -38,7 +38,7 @@ export async function generateMetadata({
 
   if (!post) {
     return {
-      title: "Post not found",
+      title: "Article not found",
       robots: { index: false, follow: false },
     };
   }
@@ -124,7 +124,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
       {
         "@type": "ListItem",
         position: 2,
-        name: "Writing",
+        name: "Articles",
         item: `${SITE_URL}/blog`,
       },
       {
@@ -151,7 +151,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
         href="/blog"
         className="font-label text-xs uppercase tracking-[0.18em] text-muted transition-colors hover:text-accent"
       >
-        ← All writing
+        ← All articles
       </Link>
 
       <header className="mt-6">
@@ -201,19 +201,19 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
 
       <footer className="mt-14 border-t border-line pt-8">
         <p className="text-sm leading-relaxed text-ink-soft">
-          Found this useful, or disagree with it?{" "}
+          Questions or corrections?{" "}
           <Link
             href="/contact"
             className="font-medium text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-accent-deep"
           >
-            Send me a note
+            Contact me
           </Link>
           .
         </p>
 
         {newer || older ? (
           <nav
-            aria-label="More posts"
+            aria-label="More articles"
             className="mt-8 grid gap-3 sm:grid-cols-2"
           >
             {newer ? (

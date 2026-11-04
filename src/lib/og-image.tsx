@@ -45,7 +45,7 @@ export function OgImageCard() {
               color: "#57534e",
             }}
           >
-            Available for new opportunities
+            Open to new roles
           </div>
         </div>
 
@@ -61,7 +61,7 @@ export function OgImageCard() {
               color: "#15803d",
             }}
           >
-            Tech Lead · React.js · Node.js · TypeScript
+            Technical Lead · React.js · Node.js · TypeScript
           </div>
         </div>
 
@@ -78,7 +78,7 @@ export function OgImageCard() {
         >
           <div style={{ display: "flex" }}>syedfaizan.dev</div>
           <div style={{ display: "flex" }}>
-            11+ years · Full-stack engineering leadership
+            11.5 years · Full-stack JavaScript
           </div>
         </div>
       </div>

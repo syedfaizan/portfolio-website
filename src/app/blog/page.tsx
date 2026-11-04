@@ -4,9 +4,9 @@ import { formatPostDate, getAllTags, posts } from "@/lib/blog";
 import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Writing — React, Next.js & frontend leadership",
+  title: "Articles — React, Next.js and frontend engineering",
   description:
-    "Notes on building and leading frontend teams: React, Next.js, TypeScript, architecture decisions and the unglamorous work of keeping a codebase healthy.",
+    "Articles on React, Next.js and TypeScript, architecture, code review and frontend team leadership.",
   alternates: {
     canonical: "/blog",
     types: { "application/rss+xml": "/blog/rss.xml" },
@@ -15,24 +15,24 @@ export const metadata: Metadata = {
     type: "website",
     url: "/blog",
     siteName: "Syed Faizan — Portfolio",
-    title: "Writing — React, Next.js & frontend leadership",
+    title: "Articles — React, Next.js and frontend engineering",
     description:
-      "Notes on building and leading frontend teams: React, Next.js, TypeScript, architecture decisions and the unglamorous work of keeping a codebase healthy.",
+      "Articles on React, Next.js and TypeScript, architecture, code review and frontend team leadership.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Writing — React, Next.js & frontend leadership",
+    title: "Articles — React, Next.js and frontend engineering",
     description:
-      "Notes on building and leading frontend teams: React, Next.js, TypeScript, architecture decisions and the unglamorous work of keeping a codebase healthy.",
+      "Articles on React, Next.js and TypeScript, architecture, code review and frontend team leadership.",
   },
 };
 
 const blogJsonLd = {
   "@context": "https://schema.org",
   "@type": "Blog",
-  name: "Syed Faizan — Writing",
+  name: "Syed Faizan — Articles",
   description:
-    "Notes on React, Next.js, TypeScript and leading frontend teams.",
+    "Articles on React, Next.js, TypeScript and frontend engineering.",
   url: `${SITE_URL}/blog`,
   author: {
     "@type": "Person",
@@ -60,21 +60,20 @@ export default function BlogIndexPage() {
 
       <header className="max-w-2xl">
         <p className="font-label text-xs uppercase tracking-[0.25em] text-accent">
-          Writing
+          Blog
         </p>
         <h1 className="mt-4 font-heading text-3xl font-semibold tracking-tight text-ink sm:text-4xl">
-          Notes from the field
+          Articles
         </h1>
         <p className="mt-4 text-[15px] leading-7 text-ink-soft">
-          Short, practical essays on React, Next.js and the parts of frontend
-          work that happen before the first commit — architecture, review
-          culture, and keeping teams unblocked.
+          Practical articles on frontend architecture, code review, developer
+          tooling and local language models.
         </p>
       </header>
 
       {posts.length === 0 ? (
         <p className="panel mt-10 p-6 text-sm text-ink-soft">
-          No posts yet. Check back soon.
+          No articles yet.
         </p>
       ) : (
         <ol className="mt-10 space-y-4">
@@ -120,7 +119,7 @@ export default function BlogIndexPage() {
                     href={`/blog/${post.slug}`}
                     className="font-label text-xs text-accent transition-colors hover:text-accent-deep"
                   >
-                    Read post →
+                    Read article →
                   </Link>
                 </div>
               </article>
@@ -131,7 +130,7 @@ export default function BlogIndexPage() {
 
       <div className="mt-10 flex flex-wrap items-center justify-between gap-3 border-t border-line pt-6 font-label text-xs text-muted">
         <p>
-          {posts.length} {posts.length === 1 ? "post" : "posts"} · Topics:{" "}
+          {posts.length} {posts.length === 1 ? "article" : "articles"} · Topics:{" "}
           {tags.join(", ")}
         </p>
         <a

@@ -3,7 +3,7 @@ import { ScreenshotPlaceholder } from "@/app/components/screenshot-placeholder";
 export const metadata = {
   title: "Running a local LLM from a 4 GB USB stick",
   description:
-    "How to run a small local model from a 4 GB pendrive with Ollama's portable Windows build, a launch script, and no admin rights.",
+    "How to run a small local model from a 4 GB USB drive using Ollama's portable Windows build, a batch launcher and no admin rights.",
   date: "2026-11-04",
   tags: ["Local AI", "Ollama", "Windows", "Tooling"],
   readingTime: "9 min read",
@@ -13,7 +13,7 @@ Most "run an LLM locally" guides assume you can install software. On a locked-do
 
 This is a setup that fits on a 4 GB stick: Ollama's standalone Windows build, `llama3.2:1b`, and a `.bat` file that starts the server and drops straight into a chat. No admin rights, no installer, no Python.
 
-One caveat before the steps: the drive is storage, not compute. The model is loaded into the host machine's RAM and runs on its CPU (or GPU). A 4 GB stick does not turn a 4 GB laptop into a 16 GB one.
+One caveat before the steps: the drive provides storage, not compute. The model loads into the host machine's RAM and runs on its CPU or GPU; the stick does not add memory.
 
 ## The 4 GB budget
 
@@ -178,7 +178,7 @@ Why the details matter:
 
 Double-click `start-ollama.bat`. You should see the server start, the client connect, and a `>>>` prompt. Type a question, then `/bye` to leave.
 
-The first run needs the network to pull the model. After that, everything is on the stick and the server never has to phone home. The only thing that changes offline is that the model is already cached.
+The first run needs the network to pull the model. After that, everything is on the stick and the server does not need network access. The model is already cached.
 
 To add a second model, run `ollama pull <model>` from a terminal that has `OLLAMA_MODELS` and `OLLAMA_HOST` set — the easiest option is a small `pull-model.bat` next to the launcher. Remember the 4 GB budget: with the app taking 2.25 GB, a second 1B model will not fit.
 
@@ -203,10 +203,10 @@ To add a second model, run `ollama pull <model>` from a terminal that has `OLLAM
 
 Ollama's API has no authentication. Binding to `127.0.0.1` is what keeps it private; do not change it to `0.0.0.0` on a shared network. The models themselves are weights, not executable plugins, but treat anything you download as untrusted: pull from the official library, and keep the drive out of machines you do not control.
 
-## Was it worth it?
+## Assessment
 
-For a locked-down laptop, yes. The whole setup is a folder, a model and a 40-line batch file. It is also a good reminder that "local AI" is mostly a storage and memory problem, not a magic one: a 1B model on a stick is a small, offline assistant, and that is exactly what it is good at.
+For a locked-down laptop, the setup works. It is a folder, a model and a 40-line batch file. Local models are constrained by storage and memory, and a 1B model on a stick is a small offline assistant.
 
 The same principle applies to the rest of the stack: the setup that survives is the one you can explain to the next person.
 
-If you try it, tell me which model you settled on — and if you find a 4 GB-friendly one that punches above its weight, I want the name.
+If you find a small model that performs well on this setup, I would like to hear about it.

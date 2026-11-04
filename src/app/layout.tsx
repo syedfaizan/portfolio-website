@@ -8,9 +8,9 @@ import { SiteNav } from "./components/site-nav";
 import { StickyCta } from "./components/sticky-cta";
 import { SITE_URL } from "@/lib/site";
 
-const siteTitle = `${personalInfo.name} — Tech Lead | React.js, Node.js, TypeScript`;
+const siteTitle = `${personalInfo.name} — Technical Lead | React, Next.js, Node.js`;
 const siteDescription =
-  "Technical Lead with 11.5 years of experience building scalable, high-performance web applications with React.js, Next.js, TypeScript, and Node.js.";
+  "Technical Lead with 11.5 years of experience building web applications with React.js, Next.js, TypeScript and Node.js.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   },
   description: siteDescription,
   keywords: [
-    "tech lead",
+    "technical lead",
     "react",
     "next.js",
     "typescript",
@@ -36,8 +36,6 @@ export const metadata: Metadata = {
     "graphql",
     "frontend",
     "full-stack",
-    "hire react developer",
-    "remote tech lead",
   ],
   authors: [{ name: personalInfo.name, url: SITE_URL }],
   creator: personalInfo.name,
@@ -121,7 +119,7 @@ export default function RootLayout({
                   Email
                 </a>
                 <Link href="/blog" className="transition-colors hover:text-accent">
-                  Writing
+                  Articles
                 </Link>
                 <Link href="/resume" className="transition-colors hover:text-accent">
                   Resume

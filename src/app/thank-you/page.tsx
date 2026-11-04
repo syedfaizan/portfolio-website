@@ -6,7 +6,7 @@ import { SITE_URL } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Message received",
   description:
-    "Thanks for reaching out — I'll get back to you within 24 hours.",
+    "Message received. I reply within 24 hours.",
   robots: { index: false, follow: true },
   alternates: { canonical: "/thank-you" },
   openGraph: {
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     url: `${SITE_URL}/thank-you`,
     siteName: `${personalInfo.name} — Portfolio`,
     title: "Message received",
-    description: "Thanks for reaching out — I'll get back to you within 24 hours.",
+    description: "Message received. I reply within 24 hours.",
   },
 };
 
@@ -28,11 +28,11 @@ export default function ThankYouPage() {
         ✓
       </span>
       <h1 className="mt-6 font-heading text-4xl font-semibold tracking-tight text-ink md:text-5xl">
-        Thanks — message received
+        Message received
       </h1>
       <p className="mt-4 max-w-md text-sm leading-relaxed text-ink-soft">
-        I&apos;ll get back to you within 24 hours (usually much sooner). In the
-        meantime, feel free to connect or explore my work.
+        I reply within 24 hours. You can also connect on LinkedIn or review my
+        work.
       </p>
 
       <div className="mt-9 flex flex-wrap justify-center gap-3">
@@ -40,18 +40,18 @@ export default function ThankYouPage() {
           href="/"
           className="btn-primary rounded-lg px-6 py-3 text-sm font-medium"
         >
-          Back to portfolio
+          Back to home
         </Link>
         <a
           href={personalInfo.linkedin}
           className="btn-outline rounded-lg px-6 py-3 text-sm font-medium"
         >
-          Connect on LinkedIn
+          LinkedIn
         </a>
       </div>
 
       <p className="mt-10 text-xs text-muted">
-        Need to add something? Email{" "}
+        To add something, email{" "}
         <a
           href={`mailto:${personalInfo.email}`}
           className="font-medium text-accent underline decoration-accent/40 underline-offset-4 hover:text-accent-deep"
