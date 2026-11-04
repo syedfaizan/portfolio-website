@@ -1,0 +1,77 @@
+export const metadata = {
+  title: "A pragmatic checklist for reviewing React pull requests",
+  description:
+    "A short, opinionated review checklist for React changes — what to look for first, what to ignore, and how to leave comments people can act on.",
+  date: "2026-09-29",
+  tags: ["Code review", "React", "Teams"],
+  readingTime: "5 min read",
+};
+
+I have reviewed a lot of React pull requests. The ones that go badly are rarely about missing semicolons. They are about a reviewer and an author disagreeing on what the change is even supposed to do.
+
+This is the checklist I actually use. It is ordered on purpose: correctness first, style last, and most of the list is about things a linter cannot see.
+
+## 1. What is the change, in one sentence?
+
+If the PR description cannot state the change in one sentence, the review starts with a question. That is not bureaucracy — it is a signal that the change may be doing several things at once and should probably be split.
+
+## 2. Does it work on the unhappy path?
+
+Most React bugs live in the states nobody designs for:
+
+- What renders while data is loading?
+- What renders when the request fails?
+- What happens if the list is empty?
+- What happens if the user clicks the button twice?
+
+I look for these before I look at the happy path. A polished success state with no error state is an unfinished feature.
+
+## 3. Are effects doing work that does not need to happen?
+
+`useEffect` is the most overused hook in React. My questions:
+
+- Is this synchronising derived state? It should be computed during render instead.
+- Is this an event handler in disguise? Move it to the handler.
+- Is the dependency array honest, or is it silencing a real problem?
+- Will this run twice in development and behave correctly if it does?
+
+If the answer to the last one is no, the effect probably needs cleanup or a different design.
+
+## 4. Is the component boundary in the right place?
+
+A component that fetches, formats, owns three pieces of state, and renders a table is doing too much. I am not looking for a specific folder structure — just for a boundary that makes the next change easy.
+
+A useful test: can I describe the component's job without using the word "and"?
+
+## 5. Accessibility is part of correctness
+
+Not a separate pass. I check:
+
+- Every interactive element is a real `button`, `a`, or input.
+- Form fields have labels — visible or properly associated.
+- Focus is managed when a dialog opens or a route changes.
+- Colour is not the only way meaning is conveyed.
+
+These are cheap to fix in review and expensive to retrofit.
+
+## 6. Are the tests testing behaviour?
+
+A test that asserts a component rendered a specific `div` is a test of the implementation. A test that says "submitting the form shows a confirmation" survives a rewrite.
+
+I would rather have three behaviour tests than thirty snapshot tests. If the PR adds logic and no test, that is usually worth a comment.
+
+## What I have stopped commenting on
+
+- **Formatting.** Let the formatter own it. If it is not automated, fix that instead of the PR.
+- **Personal preference with no consequence.** Naming, file order, arrow versus function declarations — unless the codebase has a convention, these are not review comments.
+- **"I would have done it differently."** If the change is correct, readable, and consistent, different is fine.
+
+## How to leave a comment
+
+The best review comments are specific, explain the consequence, and leave room for the author to disagree:
+
+> This effect copies `items` into state, so a parent update and a local edit can drift apart. Could we derive the filtered list during render instead?
+
+That is a question about behaviour, not a demand about style. It is also the kind of comment that teaches something.
+
+Review is a design conversation with a deadline. Keep it short, keep it kind, and keep the focus on what will break in six months.

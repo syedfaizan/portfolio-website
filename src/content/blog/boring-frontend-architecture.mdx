@@ -1,0 +1,59 @@
+export const metadata = {
+  title: "The case for boring frontend architecture",
+  description:
+    "Excitement is cheap and maintenance is not. A practical look at why the frontends that survive are the ones that choose obvious, boring solutions on purpose.",
+  date: "2026-10-28",
+  tags: ["Architecture", "React", "Teams"],
+  readingTime: "6 min read",
+};
+
+I have spent most of the last decade building frontends that other people have to maintain. Some were greenfield rewrites, some were ten-year-old platforms with a dozen contributors, and a few were rescue missions on projects that had stopped shipping.
+
+The ones that aged well had one thing in common: they were deliberately boring.
+
+## Excitement is a cost centre
+
+A new state manager, a clever abstraction, a custom build pipeline — each one feels like progress on the day you add it. Six months later it is a decision that every new engineer has to learn, every bug report has to be checked against, and every upgrade has to be reconciled with.
+
+That is not an argument against ever changing anything. It is an argument for pricing novelty honestly:
+
+- **Who pays for this?** If the answer is "whoever is on call in eight months", the bar should be high.
+- **What does it remove?** A dependency that replaces 40 lines of code is usually a dependency that will eventually require 400 lines of workarounds.
+- **Can it be undone?** Prefer decisions with a reverse gear. A feature flag is cheap; a migration is not.
+
+The best architecture review question I know is not "is this the right pattern?" It is "what will this look like to someone who joins in two years and has never seen it?"
+
+## Make the data flow obvious
+
+Most frontend complexity is not in the components. It is in the path data takes from the network to the screen. If a new engineer cannot trace that path in five minutes, the architecture is failing regardless of how elegant the folder structure looks.
+
+In practice, obvious data flow means:
+
+1. One place fetches each resource. Not one per view, not one per component that happens to need it.
+2. Types describe what actually arrives, including the empty and error cases.
+3. Derived state is computed, not synchronised. Every `useEffect` that copies props into state is a small invitation for the two copies to disagree.
+4. Mutations are explicit. If a button changes data, the code should make it obvious where the change is sent and what happens when it fails.
+
+None of this requires a particular library. It requires deciding, once, and writing it down.
+
+## Write the upgrade path down
+
+The most underrated document on a frontend team is a short page called something like `docs/frontend-decisions.md`. Not a formal RFC process — just a dated list of choices and the reason behind them.
+
+```md
+## 2026-04-12 — Charts
+
+We evaluated three charting libraries and chose the smallest one that
+supported accessible tooltips. Revisit if we need real-time updates;
+the current choice re-renders on every data point.
+```
+
+Two paragraphs like that save hours of archaeology. They also make future changes cheaper, because the next person can see which constraint has actually changed instead of guessing.
+
+## Boring is a feature
+
+The teams I have seen ship the most are rarely the ones with the most sophisticated tooling. They are the ones where a feature can be built without a meeting about the build system, where the test suite is fast enough to run before pushing, and where the deployment process is the same on a Friday as it is on a Tuesday.
+
+That is what "boring" buys you: attention. Attention for the product, for the user, and for the genuinely hard problems that deserve the cleverness.
+
+If you are starting a new project, optimise for the version of the codebase that exists in three years. It will be maintained by people who are tired, under time pressure, and very grateful that the foundations are obvious.

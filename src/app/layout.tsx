@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import "./globals.css";
 import personalInfo from "./personal-info.json";
 import { CurrentYear } from "./components/current-year";
@@ -119,6 +120,12 @@ export default function RootLayout({
                 >
                   Email
                 </a>
+                <Link href="/blog" className="transition-colors hover:text-accent">
+                  Writing
+                </Link>
+                <Link href="/resume" className="transition-colors hover:text-accent">
+                  Résumé
+                </Link>
                 <a
                   href={personalInfo.website}
                   className="transition-colors hover:text-accent"
@@ -130,8 +137,6 @@ export default function RootLayout({
               <p className="text-xs text-muted">
                 {personalInfo.location} · Available for remote and on-site roles
               </p>
-
-
 
               <p className="text-xs text-muted">
                 © <CurrentYear /> {personalInfo.name} · Built with Next.js &amp;

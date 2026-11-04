@@ -28,7 +28,7 @@ export default function ListPage() {
           <p className="text-sm text-ink-soft">
             Prefer a grid?{" "}
             <Link
-              href="/"
+              href="/resume"
               className="font-medium text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-accent-deep"
             >
               Switch to the grid layout ↗

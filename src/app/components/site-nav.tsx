@@ -6,19 +6,28 @@ import { usePathname } from "next/navigation";
 
 export function SiteNav() {
   const pathname = usePathname();
-  const isGrid = pathname === "/";
+  const isResume = pathname === "/resume";
   const isList = pathname === "/list";
+  const onPortfolio = isResume || isList;
 
   // The section anchors only exist on the two portfolio layouts, so from any
-  // other page they have to point back home first.
-  const sectionHref = (hash: string) => (isGrid || isList ? hash : `/${hash}`);
+  // other page they have to point at the résumé first.
+  const sectionHref = (hash: string) => (onPortfolio ? hash : `/resume${hash}`);
 
   const navLinks = [
-    { href: sectionHref("#about"), label: "About" },
+    { href: "/resume", label: "Résumé" },
     { href: sectionHref("#projects"), label: "Work" },
     { href: sectionHref("#resume"), label: "Experience" },
+    { href: "/blog", label: "Blog" },
     { href: "/contact", label: "Contact" },
   ];
+
+  const isActive = (href: string) => {
+    if (href === "/blog") return pathname.startsWith("/blog");
+    if (href === "/resume") return onPortfolio;
+    if (href === "/contact") return pathname === "/contact";
+    return false;
+  };
 
   return (
     <nav className="fixed left-0 right-0 top-0 z-50 border-b border-line bg-paper">
@@ -37,44 +46,72 @@ export function SiteNav() {
           </span>
         </Link>
 
-        <div className="hidden items-center gap-1 text-sm md:flex">
+        <div className="hidden items-center gap-1 text-sm lg:flex">
           {navLinks.map((link) => (
-            <a
+            <Link
               key={link.href}
               href={link.href}
-              className="rounded-md px-3 py-1.5 text-ink-soft transition-colors hover:bg-card hover:text-ink"
+              aria-current={isActive(link.href) ? "page" : undefined}
+              className={`rounded-md px-3 py-1.5 transition-colors hover:bg-card hover:text-ink ${
+                isActive(link.href) ? "text-ink" : "text-ink-soft"
+              }`}
             >
               {link.label}
-            </a>
+            </Link>
           ))}
         </div>
 
-        <div className="flex items-center gap-3">
-          {/* View toggle */}
-          <div className="flex items-center gap-0.5 rounded-lg border border-line p-0.5 font-label text-[11px]">
+        <div className="flex items-center gap-2 sm:gap-3">
+          {/* Compact navigation for phones and tablets, where the full row
+              does not fit next to the layout toggle. */}
+          <div className="flex items-center gap-1 text-sm lg:hidden">
             <Link
-              href="/"
-              aria-current={isGrid ? "page" : undefined}
-              className={
-                isGrid
-                  ? "rounded-md bg-ink px-2.5 py-1 text-paper"
-                  : "rounded-md px-2.5 py-1 text-ink-soft transition-colors hover:text-ink"
-              }
+              href="/blog"
+              aria-current={isActive("/blog") ? "page" : undefined}
+              className={`rounded-md px-2.5 py-1.5 transition-colors hover:bg-card hover:text-ink ${
+                isActive("/blog") ? "text-ink" : "text-ink-soft"
+              }`}
             >
-              Grid
+              Blog
             </Link>
             <Link
-              href="/list"
-              aria-current={isList ? "page" : undefined}
-              className={
-                isList
-                  ? "rounded-md bg-ink px-2.5 py-1 text-paper"
-                  : "rounded-md px-2.5 py-1 text-ink-soft transition-colors hover:text-ink"
-              }
+              href="/resume"
+              aria-current={onPortfolio ? "page" : undefined}
+              className={`rounded-md px-2.5 py-1.5 transition-colors hover:bg-card hover:text-ink ${
+                onPortfolio ? "text-ink" : "text-ink-soft"
+              }`}
             >
-              List
+              Résumé
             </Link>
           </div>
+
+          {/* The layout switch only makes sense on the two résumé layouts. */}
+          {onPortfolio ? (
+            <div className="hidden items-center gap-0.5 rounded-lg border border-line p-0.5 font-label text-[11px] lg:flex">
+              <Link
+                href="/resume"
+                aria-current={isResume ? "page" : undefined}
+                className={
+                  isResume
+                    ? "rounded-md bg-ink px-2.5 py-1 text-paper"
+                    : "rounded-md px-2.5 py-1 text-ink-soft transition-colors hover:text-ink"
+                }
+              >
+                Grid
+              </Link>
+              <Link
+                href="/list"
+                aria-current={isList ? "page" : undefined}
+                className={
+                  isList
+                    ? "rounded-md bg-ink px-2.5 py-1 text-paper"
+                    : "rounded-md px-2.5 py-1 text-ink-soft transition-colors hover:text-ink"
+                }
+              >
+                List
+              </Link>
+            </div>
+          ) : null}
 
           <Link
             href="/contact"
