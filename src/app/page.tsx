@@ -2,19 +2,15 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import personalInfo from "./personal-info.json";
 import { SocialLinks } from "./components/social-links";
-import { formatPostDate, getAllTags, posts } from "@/lib/blog";
 import { SITE_URL } from "@/lib/site";
 
 const description =
-  "Syed Faizan is a Technical Lead with 11.5 years of experience in React, Next.js, TypeScript and Node.js. Articles on architecture, tooling and local models.";
+  "Syed Faizan is a Technical Lead with 12 years of experience building production web platforms with React, Next.js, TypeScript and Node.js. Selected work, experience and contact.";
 
 export const metadata: Metadata = {
   title: { absolute: "Syed Faizan — Technical Lead" },
   description,
-  alternates: {
-    canonical: "/",
-    types: { "application/rss+xml": "/blog/rss.xml" },
-  },
+  alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     url: "/",
@@ -44,9 +40,31 @@ const websiteJsonLd = {
   },
 };
 
+const capabilities = [
+  {
+    number: "01",
+    title: "Frontend architecture",
+    description:
+      "React and Next.js application structure, design systems and state management for large, content-heavy products.",
+  },
+  {
+    number: "02",
+    title: "Full-stack delivery",
+    description:
+      "Node.js and NestJS services, GraphQL and REST APIs, commerce integrations and data flows that hold up under real traffic.",
+  },
+  {
+    number: "03",
+    title: "Performance and quality",
+    description:
+      "Core Web Vitals, caching and build tooling, plus code review and mentoring for small product teams.",
+  },
+];
+
 export default function HomePage() {
-  const latestPosts = posts.slice(0, 3);
-  const topics = getAllTags().slice(0, 6);
+  const featuredProject = personalInfo.projects[0];
+  const otherProjects = personalInfo.projects.slice(1, 3);
+  const recentRoles = personalInfo.experience.slice(0, 3);
 
   return (
     <div className="mx-auto max-w-5xl px-4 py-14 sm:px-6 md:py-20">
@@ -62,35 +80,36 @@ export default function HomePage() {
             Syed Faizan · Technical Lead
           </p>
 
-          <h1 className="mt-6 max-w-2xl font-heading text-4xl font-semibold leading-[1.08] tracking-tight text-ink sm:text-5xl">
-            I build web platforms. I write about the{" "}
+          <h1 className="mt-6 max-w-2xl font-display text-4xl font-semibold leading-[1.08] tracking-tight text-ink sm:text-5xl">
+            I build web platforms that{" "}
             <span className="text-gradient-green italic">
-              engineering decisions
-            </span>{" "}
-            behind them.
+              hold up in production
+            </span>
+            .
           </h1>
 
           <p className="mt-6 max-w-2xl text-[15px] leading-7 text-ink-soft md:text-base">
-            11.5 years with React, Next.js, TypeScript and Node.js, mostly on
+            12 years with React, Next.js, TypeScript and Node.js, building
             e-commerce and media platforms for clients in the UAE and India.
           </p>
           <p className="mt-3 max-w-2xl text-[15px] leading-7 text-ink-soft">
-            Articles cover architecture, code review, developer tooling and
-            local language models.
+            I lead frontend architecture, ship full-stack features and care
+            about the performance, maintainability and operational details that
+            keep a product reliable.
           </p>
 
           <div className="mt-7 flex flex-wrap items-center gap-3">
             <Link
-              href="/blog"
+              href="/resume#projects"
               className="btn-primary rounded-lg px-5 py-2.5 text-sm font-medium"
             >
-              Read articles
+              View selected work
             </Link>
             <Link
-              href="/contact"
+              href="/resume"
               className="btn-outline rounded-lg px-5 py-2.5 text-sm font-medium"
             >
-              Contact
+              Resume
             </Link>
           </div>
 
@@ -121,7 +140,7 @@ export default function HomePage() {
                 Focus
               </dt>
               <dd className="mt-0.5 text-ink">
-                Frontend architecture · Node.js · local models
+                Frontend architecture · Node.js · performance
               </dd>
             </div>
             <div>
@@ -145,101 +164,210 @@ export default function HomePage() {
       </section>
 
       <section className="mt-16 border-t border-line pt-10 md:mt-20">
-        <div className="flex flex-wrap items-end justify-between gap-3">
-          <div>
-            <p className="font-label text-[11px] uppercase tracking-[0.22em] text-accent">
-              Articles
-            </p>
-            <h2 className="mt-2 font-heading text-2xl font-semibold tracking-tight text-ink sm:text-3xl">
-              Latest articles
-            </h2>
-          </div>
-          <Link
-            href="/blog"
-            className="font-label text-xs text-accent transition-colors hover:text-accent-deep"
-          >
-            All articles →
-          </Link>
+        <div className="max-w-2xl">
+          <p className="font-label text-[11px] uppercase tracking-[0.22em] text-accent">
+            What I do
+          </p>
+          <h2 className="mt-2 font-display text-2xl font-semibold tracking-tight text-ink sm:text-3xl">
+            Product engineering, end to end
+          </h2>
         </div>
 
-        <ol className="mt-6 divide-y divide-line border-y border-line">
-          {latestPosts.map((post) => (
-            <li key={post.slug}>
-              <Link
-                href={`/blog/${post.slug}`}
-                className="group grid gap-1.5 py-5 sm:grid-cols-[8.5rem_minmax(0,1fr)_auto] sm:items-baseline sm:gap-6"
-              >
-                <time
-                  dateTime={post.date}
-                  className="font-label text-[11px] uppercase tracking-[0.14em] text-muted"
-                >
-                  {formatPostDate(post.date)}
-                </time>
-                <span>
-                  <span className="block font-heading text-lg font-semibold tracking-tight text-ink transition-colors group-hover:text-accent">
-                    {post.title}
-                  </span>
-                  <span className="mt-1 block text-sm leading-relaxed text-ink-soft">
-                    {post.description}
-                  </span>
-                </span>
-                <span
-                  aria-hidden
-                  className="hidden font-label text-sm text-muted transition-colors group-hover:text-accent sm:block"
-                >
-                  →
-                </span>
-              </Link>
-            </li>
+        <div className="mt-6 grid gap-4 md:grid-cols-3">
+          {capabilities.map((capability) => (
+            <article key={capability.number} className="panel p-6">
+              <p className="font-label text-[10px] uppercase tracking-[0.2em] text-muted">
+                {capability.number}
+              </p>
+              <h3 className="mt-3 font-heading text-lg font-semibold tracking-tight text-ink">
+                {capability.title}
+              </h3>
+              <p className="mt-2 text-sm leading-relaxed text-ink-soft">
+                {capability.description}
+              </p>
+            </article>
           ))}
-        </ol>
-
-        <ul className="mt-5 flex flex-wrap items-center gap-2">
-          <li className="font-label text-[10px] uppercase tracking-[0.18em] text-muted">
-            Topics
-          </li>
-          {topics.map((tag) => (
-            <li
-              key={tag}
-              className="chip rounded-full px-2.5 py-0.5 font-label text-[10px] uppercase tracking-wide"
-            >
-              {tag}
-            </li>
-          ))}
-        </ul>
+        </div>
       </section>
 
       <section className="mt-16 border-t border-line pt-10 md:mt-20">
-        <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
-          <div className="max-w-xl">
+        <div className="flex flex-wrap items-end justify-between gap-3">
+          <div>
             <p className="font-label text-[11px] uppercase tracking-[0.22em] text-accent">
-              Resume
+              Work
             </p>
-            <h2 className="mt-3 font-heading text-2xl font-semibold tracking-tight text-ink sm:text-3xl">
-              Experience and projects
+            <h2 className="mt-2 font-display text-2xl font-semibold tracking-tight text-ink sm:text-3xl">
+              Selected projects
             </h2>
-            <p className="mt-3 text-sm leading-relaxed text-ink-soft">
-              Full work history, selected projects, education and tools.
-            </p>
           </div>
           <Link
-            href="/resume"
-            className="btn-primary shrink-0 rounded-lg px-5 py-2.5 text-sm font-medium"
+            href="/resume#projects"
+            className="font-label text-xs text-accent transition-colors hover:text-accent-deep"
           >
-            View resume →
+            Full work history →
           </Link>
         </div>
 
-        <p className="mt-6 font-label text-[11px] text-muted">
-          Switch to{" "}
-          <Link
-            href="/list"
-            className="text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-accent-deep"
-          >
-            list view
-          </Link>
-          .
-        </p>
+        <article className="panel panel-hover mt-6 p-7 sm:p-8">
+          <div className="flex flex-wrap items-start justify-between gap-3">
+            <h3 className="font-heading text-xl font-semibold tracking-tight text-ink">
+              {featuredProject.title}
+            </h3>
+            <span className="gradient-green shrink-0 rounded-md px-2 py-0.5 font-label text-[10px] uppercase tracking-wide text-white">
+              Featured
+            </span>
+          </div>
+          <p className="mt-3 max-w-3xl text-sm leading-relaxed text-ink-soft">
+            {featuredProject.description}
+          </p>
+          <div className="mt-4 flex flex-wrap gap-1.5">
+            {featuredProject.tags.map((tag) => (
+              <span
+                key={tag}
+                className="chip font-label rounded-md px-2.5 py-1 text-[11px] uppercase tracking-wide"
+              >
+                {tag}
+              </span>
+            ))}
+          </div>
+          {featuredProject.link !== "#" ? (
+            <a
+              href={featuredProject.link}
+              target="_blank"
+              rel="noreferrer"
+              className="mt-5 inline-flex items-center gap-1.5 font-label text-xs font-medium text-accent transition-colors hover:text-accent-deep"
+            >
+              Visit rivolishop.com ↗
+            </a>
+          ) : null}
+        </article>
+
+        <div className="mt-4 grid gap-4 sm:grid-cols-2">
+          {otherProjects.map((project) => (
+            <article key={project.title} className="panel panel-hover p-6">
+              <h3 className="font-heading text-lg font-semibold tracking-tight text-ink">
+                {project.title}
+              </h3>
+              <p className="mt-2 text-[13px] leading-relaxed text-ink-soft">
+                {project.description}
+              </p>
+              <div className="mt-3 flex flex-wrap gap-1">
+                {project.tags.slice(0, 4).map((tag) => (
+                  <span
+                    key={tag}
+                    className="chip font-label rounded-md px-2 py-0.5 text-[11px] uppercase tracking-wide"
+                  >
+                    {tag}
+                  </span>
+                ))}
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section className="mt-16 border-t border-line pt-10 md:mt-20">
+        <div className="grid gap-8 md:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] md:gap-12">
+          <div>
+            <p className="font-label text-[11px] uppercase tracking-[0.22em] text-accent">
+              Experience
+            </p>
+            <h2 className="mt-2 font-display text-2xl font-semibold tracking-tight text-ink sm:text-3xl">
+              Recent roles
+            </h2>
+
+            <ol className="mt-6 space-y-4">
+              {recentRoles.map((job) => (
+                <li key={`${job.role}-${job.period}`} className="panel p-5">
+                  <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+                    <p className="text-sm font-semibold text-ink">{job.role}</p>
+                    <span className="font-label text-[10px] uppercase tracking-wide text-muted">
+                      {job.period}
+                    </span>
+                  </div>
+                  <p className="mt-1 text-xs font-medium text-accent">
+                    {job.company.split("\n")[0]}
+                  </p>
+                  <p className="mt-2 text-[13px] leading-relaxed text-ink-soft">
+                    {job.achievements[0]}
+                  </p>
+                </li>
+              ))}
+            </ol>
+
+            <Link
+              href="/resume#resume"
+              className="mt-5 inline-flex font-label text-xs text-accent transition-colors hover:text-accent-deep"
+            >
+              View full experience →
+            </Link>
+          </div>
+
+          <div>
+            <p className="font-label text-[11px] uppercase tracking-[0.22em] text-accent">
+              Toolkit
+            </p>
+            <h2 className="mt-2 font-display text-2xl font-semibold tracking-tight text-ink sm:text-3xl">
+              Core stack
+            </h2>
+
+            <div className="mt-6 space-y-4">
+              {personalInfo.skills.map((group) => (
+                <div key={group.category}>
+                  <p className="mb-2 text-[11px] font-semibold uppercase tracking-wide text-ink-soft">
+                    {group.category}
+                  </p>
+                  <div className="flex flex-wrap gap-1.5">
+                    {group.items.map((skill) => (
+                      <span
+                        key={skill}
+                        className="chip font-label rounded-md px-2 py-0.5 text-[11px]"
+                      >
+                        {skill}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="mt-16 border-t border-line pt-10 md:mt-20">
+        <div className="panel relative p-8 text-center sm:p-12">
+          <span
+            aria-hidden
+            className="gradient-green absolute inset-x-0 top-0 h-[3px] rounded-t-[15px]"
+          />
+          <p className="font-label text-xs uppercase tracking-[0.25em] text-accent">
+            Open to work
+          </p>
+          <h2 className="mt-4 font-display text-2xl font-semibold tracking-tight text-ink sm:text-3xl">
+            Let&apos;s build something reliable.
+          </h2>
+          <p className="mx-auto mt-4 max-w-lg text-sm leading-relaxed text-ink-soft">
+            Open to Technical Lead and senior engineering roles. Email is the
+            best way to reach me.
+          </p>
+          <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
+            <Link
+              href="/contact"
+              className="btn-primary rounded-lg px-6 py-3 text-sm font-medium"
+            >
+              Contact
+            </Link>
+            <a
+              href={`mailto:${personalInfo.email}`}
+              className="btn-outline rounded-lg px-6 py-3 text-sm font-medium"
+            >
+              Email
+            </a>
+          </div>
+          <p className="mt-4 text-xs text-muted">
+            Replies usually within 24 hours.
+          </p>
+        </div>
       </section>
     </div>
   );

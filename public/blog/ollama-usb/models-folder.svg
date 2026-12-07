@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" xml:space="preserve">
+
+<defs>
+  <filter id="shadow" x="-15%" y="-15%" width="130%" height="140%">
+    <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#0f172a" flood-opacity="0.16"/>
+  </filter>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#166534"/>
+    <stop offset="0.55" stop-color="#16a34a"/>
+    <stop offset="1" stop-color="#34d399"/>
+  </linearGradient>
+</defs>
+  <rect width="1600" height="1000" fill="#e9edf3"/>
+
+  <!-- Terminal -->
+  <g filter="url(#shadow)">
+    <rect x="50" y="50" width="720" height="900" rx="14" fill="#0b0f14"/>
+    <path d="M50 64a14 14 0 0 1 14-14h692a14 14 0 0 1 14 14v50H50z" fill="#1b1b1b"/>
+    <line x1="50" y1="114" x2="770" y2="114" stroke="#2a2a2a"/>
+    <rect x="78" y="72" width="34" height="24" rx="5" fill="#1e2a44"/>
+    <text x="95" y="89" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="13" fill="#93c5fd" text-anchor="middle">&gt;_</text>
+    <text x="130" y="90" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="17" fill="#d1d5db">Windows PowerShell</text>
+    <g stroke="#9ca3af" stroke-width="1.6" fill="none">
+      <path d="M700 82h12"/>
+      <rect x="724" y="77" width="11" height="11" rx="1.5"/>
+      <path d="M752 78l10 10M762 78l-10 10"/>
+    </g>
+
+    <g font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="17">
+      <text x="88" y="176" fill="#e5e7eb"><tspan fill="#9ca3af">PS E:\&gt;</tspan> ollama list</text>
+      <text x="88" y="222" fill="#9ca3af">NAME</text>
+      <text x="240" y="222" fill="#9ca3af">ID</text>
+      <text x="420" y="222" fill="#9ca3af">SIZE</text>
+      <text x="520" y="222" fill="#9ca3af">MODIFIED</text>
+      <text x="88" y="258" fill="#e5e7eb">llama3.2:1b</text>
+      <text x="240" y="258" fill="#e5e7eb">baf6a260ebb1</text>
+      <text x="420" y="258" fill="#e5e7eb">1.3 GB</text>
+      <text x="520" y="258" fill="#e5e7eb">2 minutes ago</text>
+
+      <text x="88" y="330" fill="#e5e7eb"><tspan fill="#9ca3af">PS E:\&gt;</tspan> Get-ChildItem .\models -Recurse |</text>
+      <text x="88" y="366" fill="#e5e7eb"><tspan fill="#9ca3af">&gt;&gt;</tspan> Measure-Object -Property Length -Sum</text>
+
+      <text x="88" y="438" fill="#d1d5db">Count    : 3</text>
+      <text x="88" y="474" fill="#d1d5db">Sum      : 1,327,483,904</text>
+
+      <text x="88" y="546" fill="#e5e7eb"><tspan fill="#9ca3af">PS E:\&gt;</tspan> Get-PSDrive E</text>
+
+      <text x="88" y="618" fill="#9ca3af">Name  Used (GB)  Free (GB)  Root</text>
+      <text x="88" y="654" fill="#d1d5db">E           3.31       0.40  E:\</text>
+
+      <text x="88" y="726" fill="#e5e7eb"><tspan fill="#9ca3af">PS E:\&gt;</tspan> <tspan fill="#e5e7eb">█</tspan></text>
+    </g>
+  </g>
+
+  <!-- Explorer -->
+  <g filter="url(#shadow)">
+    <rect x="810" y="50" width="740" height="900" rx="16" fill="#ffffff" stroke="#d8dee7"/>
+    <path d="M810 66a16 16 0 0 1 16-16h708a16 16 0 0 1 16 16v50H810z" fill="#f5f7fa"/>
+    <line x1="810" y1="116" x2="1550" y2="116" stroke="#e3e8ef"/>
+
+
+  <g transform="translate(840 72)">
+    <path d="M0 3.5A3.5 3.5 0 0 1 3.5 0h10.2l4.2 4.4h17.1A3.5 3.5 0 0 1 38.5 7.9v21.6A3.5 3.5 0 0 1 35 33H3.5A3.5 3.5 0 0 1 0 29.5z" fill="#f6c453"/>
+    <path d="M0 9.4h38.5v20.1A3.5 3.5 0 0 1 35 33H3.5A3.5 3.5 0 0 1 0 29.5z" fill="#ffd977"/>
+    <path d="M0 9.4h38.5" stroke="#e0a92f" stroke-width="1.2"/>
+  </g>
+    <text x="896" y="99" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="20" font-weight="600" fill="#1f2937">models</text>
+    <g stroke="#4b5563" stroke-width="1.6" fill="none">
+      <path d="M1474 82h12"/>
+      <rect x="1498" y="77" width="11" height="11" rx="1.5"/>
+      <path d="M1526 78l10 10M1536 78l-10 10"/>
+    </g>
+
+    <rect x="810" y="116" width="740" height="66" fill="#fbfcfe"/>
+    <g stroke="#4b5563" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M844 140l-8 7 8 7M836 147h12"/>
+      <path d="M882 140l8 7-8 7M890 147h-12"/>
+      <path d="M916 155l7-7 7 7M923 148v14"/>
+    </g>
+    <rect x="954" y="130" width="566" height="38" rx="19" fill="#ffffff" stroke="#d8dee7"/>
+    <text x="978" y="155" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" fill="#6b7280">This PC</text>
+    <path d="M1040 147l4 3-4 3" stroke="#9ca3af" stroke-width="1.5" fill="none"/>
+    <text x="1054" y="155" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" fill="#6b7280">OLLAMA (E:)</text>
+    <path d="M1166 147l4 3-4 3" stroke="#9ca3af" stroke-width="1.5" fill="none"/>
+    <text x="1180" y="155" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" fill="#111827">models</text>
+
+    <rect x="810" y="182" width="740" height="44" fill="#fbfcfd"/>
+    <line x1="810" y1="226" x2="1550" y2="226" stroke="#e3e8ef"/>
+    <text x="846" y="210" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" letter-spacing="1.2" fill="#6b7280">NAME</text>
+    <text x="1180" y="210" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" letter-spacing="1.2" fill="#6b7280">TYPE</text>
+    <text x="1404" y="210" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" letter-spacing="1.2" fill="#6b7280">SIZE</text>
+
+    <g font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="17" fill="#1f2937">
+
+  <g transform="translate(840 254)">
+    <path d="M0 3.5A3.5 3.5 0 0 1 3.5 0h10.2l4.2 4.4h17.1A3.5 3.5 0 0 1 38.5 7.9v21.6A3.5 3.5 0 0 1 35 33H3.5A3.5 3.5 0 0 1 0 29.5z" fill="#f6c453"/>
+    <path d="M0 9.4h38.5v20.1A3.5 3.5 0 0 1 35 33H3.5A3.5 3.5 0 0 1 0 29.5z" fill="#ffd977"/>
+    <path d="M0 9.4h38.5" stroke="#e0a92f" stroke-width="1.2"/>
+  </g>
+      <text x="892" y="280">blobs</text>
+      <text x="1180" y="280" fill="#4b5563">File folder</text>
+      <text x="1404" y="280" fill="#4b5563">1.24 GB</text>
+      <line x1="840" y1="318" x2="1520" y2="318" stroke="#eef1f5"/>
+
+
+  <g transform="translate(840 348)">
+    <path d="M0 3.5A3.5 3.5 0 0 1 3.5 0h10.2l4.2 4.4h17.1A3.5 3.5 0 0 1 38.5 7.9v21.6A3.5 3.5 0 0 1 35 33H3.5A3.5 3.5 0 0 1 0 29.5z" fill="#f6c453"/>
+    <path d="M0 9.4h38.5v20.1A3.5 3.5 0 0 1 35 33H3.5A3.5 3.5 0 0 1 0 29.5z" fill="#ffd977"/>
+    <path d="M0 9.4h38.5" stroke="#e0a92f" stroke-width="1.2"/>
+  </g>
+      <text x="892" y="374">manifests</text>
+      <text x="1180" y="374" fill="#4b5563">File folder</text>
+      <text x="1404" y="374" fill="#4b5563">12 KB</text>
+      <line x1="840" y1="412" x2="1520" y2="412" stroke="#eef1f5"/>
+    </g>
+
+    <!-- Model summary -->
+    <rect x="840" y="452" width="680" height="330" rx="12" fill="#f8fafc" stroke="#e3e8ef"/>
+    <text x="872" y="496" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" letter-spacing="1.4" fill="#6b7280">INSTALLED MODEL</text>
+    <text x="872" y="536" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="600" fill="#111827">llama3.2:1b</text>
+    <text x="872" y="566" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" fill="#4b5563">1.3 GB on disk · roughly 2 GB in RAM</text>
+
+    <text x="872" y="622" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" letter-spacing="1.4" fill="#6b7280">DRIVE CAPACITY</text>
+    <rect x="872" y="642" width="616" height="12" rx="6" fill="#e5e7eb"/>
+    <rect x="872" y="642" width="548" height="12" rx="6" fill="url(#accent)"/>
+    <text x="872" y="686" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" fill="#4b5563">3.31 GB used</text>
+    <text x="1488" y="686" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="600" fill="#15803d" text-anchor="end">410 MB free</text>
+
+    <text x="872" y="736" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#6b7280">Capacity 3.72 GB · exFAT</text>
+
+    <!-- Status bar -->
+    <line x1="810" y1="906" x2="1550" y2="906" stroke="#e3e8ef"/>
+    <text x="846" y="932" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#4b5563">2 items</text>
+    <text x="932" y="932" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#9ca3af">|</text>
+    <text x="950" y="932" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#4b5563">1.24 GB</text>
+    <text x="1454" y="932" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#4b5563" text-anchor="end">410 MB free of 3.72 GB</text>
+  </g>
+</svg>

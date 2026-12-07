@@ -6,7 +6,7 @@ import { SITE_URL } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Contact Syed Faizan, Technical Lead with 11.5 years in React.js, Next.js, TypeScript and Node.js. Open to Technical Lead and senior engineering roles.",
+    "Contact Syed Faizan, Technical Lead with 12 years in React.js, Next.js, TypeScript and Node.js. Open to Technical Lead and senior engineering roles.",
   alternates: { canonical: "/contact" },
   openGraph: {
     type: "website",
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     siteName: `${personalInfo.name} — Portfolio`,
     title: `Contact ${personalInfo.name}`,
     description:
-      "Contact Syed Faizan, Technical Lead with 11.5 years in React.js, Next.js, TypeScript and Node.js.",
+      "Contact Syed Faizan, Technical Lead with 12 years in React.js, Next.js, TypeScript and Node.js.",
   },
 };
 
@@ -31,7 +31,7 @@ export default function ContactPage() {
           <span className="h-1.5 w-1.5 bg-accent" />
           Open to new roles
         </p>
-        <h1 className="mt-5 font-heading text-3xl font-semibold tracking-tight text-ink md:text-4xl">
+        <h1 className="mt-5 font-display text-3xl font-semibold tracking-tight text-ink md:text-4xl">
           Contact
         </h1>
         <p className="mt-4 max-w-xl text-sm leading-relaxed text-ink-soft">

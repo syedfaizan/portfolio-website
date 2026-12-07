@@ -7,7 +7,7 @@ import { SocialLinks } from "@/app/components/social-links";
 export const metadata: Metadata = {
   title: { absolute: "Resume — Syed Faizan | Technical Lead" },
   description:
-    "Resume of Syed Faizan, Technical Lead: 11.5 years with React.js, Next.js, TypeScript and Node.js, plus selected projects, experience and skills.",
+    "Resume of Syed Faizan, Technical Lead: 12 years with React.js, Next.js, TypeScript and Node.js, plus selected projects, experience and skills.",
   alternates: { canonical: "/resume" },
   openGraph: {
     type: "website",
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     siteName: "Syed Faizan — Portfolio",
     title: "Resume — Syed Faizan | Technical Lead",
     description:
-      "Selected projects, 11.5 years of experience, tech stack, education and publications.",
+      "Selected projects, 12 years of experience, tech stack, education and recognition.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Resume — Syed Faizan | Technical Lead",
     description:
-      "Selected projects, 11.5 years of experience, tech stack, education and publications.",
+      "Selected projects, 12 years of experience, tech stack, education and recognition.",
   },
 };
 
@@ -63,14 +63,14 @@ export default function ResumePage() {
             <span className="h-1.5 w-1.5 bg-accent" />
             Open to new roles
           </p>
-          <h1 className="mt-6 font-heading text-3xl font-semibold tracking-tight text-ink md:text-4xl">
+          <h1 className="mt-6 font-display text-3xl font-semibold tracking-tight text-ink md:text-4xl">
             {personalInfo.name}
           </h1>
           <p className="mt-2 font-label text-sm uppercase tracking-wide text-gradient-green">
             Technical Lead · React.js · Node.js · TypeScript
           </p>
           <p className="mt-5 text-sm leading-relaxed text-ink-soft">
-            11.5 years building web platforms for e-commerce, media and
+            12 years building web platforms for e-commerce, media and
             enterprise clients, leading teams and frontend architecture.
           </p>
 
@@ -122,7 +122,7 @@ export default function ResumePage() {
             About
           </p>
           <p className="mt-4 text-sm leading-relaxed text-ink-soft">
-            Technical Lead with 11.5 years of experience in full-stack
+            Technical Lead with 12 years of experience in full-stack
             JavaScript, specialising in React.js, TypeScript, Next.js and
             Node.js. I lead teams and build web platforms for media and
             e-commerce clients in the UAE and India.
@@ -337,7 +337,7 @@ export default function ResumePage() {
           ))}
           <div className="mt-5 border-t border-line pt-5">
             <p className="font-label text-[11px] uppercase tracking-wide text-muted">
-              Publications
+              Research &amp; recognition
             </p>
             <ul className="mt-2 space-y-2">
               {personalInfo.publications.map((pub) => (
@@ -364,7 +364,7 @@ export default function ResumePage() {
           <p className="font-label text-xs uppercase tracking-[0.25em] text-accent">
             Open to work
           </p>
-          <h2 className="mt-4 font-heading text-3xl font-semibold tracking-tight text-ink md:text-4xl">
+          <h2 className="mt-4 font-display text-3xl font-semibold tracking-tight text-ink md:text-4xl">
             Contact
           </h2>
           <p className="mx-auto mt-4 max-w-md text-sm leading-relaxed text-ink-soft">

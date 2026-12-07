@@ -7,7 +7,7 @@ import { SocialLinks } from "../components/social-links";
 export const metadata: Metadata = {
   title: "Experience, projects and skills",
   description:
-    "Selected projects, 11.5 years of experience, tech stack, education and publications for Syed Faizan, Technical Lead.",
+    "Selected projects, 12 years of experience, tech stack, education and recognition for Syed Faizan, Technical Lead.",
   alternates: { canonical: "/list" },
   openGraph: {
     type: "website",
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     siteName: "Syed Faizan — Portfolio",
     title: "Syed Faizan — Experience, projects and skills",
     description:
-      "Selected projects, experience, tech stack, education and publications.",
+      "Selected projects, experience, tech stack, education and recognition.",
   },
 };
 
@@ -45,12 +45,12 @@ export default function ListPage() {
             <span className="h-1.5 w-1.5 bg-accent" />
             Open to new roles
           </p>
-          <h1 className="mt-7 font-heading text-4xl font-semibold leading-[1.1] tracking-tight text-ink sm:text-5xl md:text-6xl">
+          <h1 className="mt-7 font-display text-4xl font-semibold leading-[1.1] tracking-tight text-ink sm:text-5xl md:text-6xl">
             Technical Lead building{" "}
             <span className="text-gradient-green italic">web platforms</span>.
           </h1>
           <p className="mt-6 max-w-2xl text-base leading-relaxed text-ink-soft md:text-lg">
-            11.5 years building web platforms with React.js, Next.js, TypeScript
+            12 years building web platforms with React.js, Next.js, TypeScript
             and Node.js, leading teams and frontend architecture for e-commerce,
             media and enterprise clients.
           </p>
@@ -82,7 +82,7 @@ export default function ListPage() {
         <div className="mt-12 grid grid-cols-1 gap-6 lg:grid-cols-5">
           <div className="panel p-8 lg:col-span-3">
             <p className="text-[15px] leading-relaxed text-stone-700">
-              Technical Lead with 11.5 years of experience in full-stack
+              Technical Lead with 12 years of experience in full-stack
               JavaScript, specialising in React.js, TypeScript, Next.js and
               Node.js. I lead teams and build web platforms for media and
               e-commerce clients in the UAE and India.
@@ -229,9 +229,12 @@ export default function ListPage() {
         </div>
       </section>
 
-      {/* Education & Publications */}
+      {/* Education & recognition */}
       <section className="mx-auto max-w-5xl px-6">
-        <SectionHeading eyebrow="Background" title="Education and publications" />
+        <SectionHeading
+          eyebrow="Background"
+          title="Education, research and recognition"
+        />
         <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2">
           <div className="panel p-7">
             <p className="font-label text-[11px] uppercase tracking-[0.18em] text-muted">
@@ -256,7 +259,7 @@ export default function ListPage() {
 
           <div className="panel p-7">
             <p className="font-label text-[11px] uppercase tracking-[0.18em] text-muted">
-              Publications
+              Research &amp; recognition
             </p>
             <ul className="mt-4 space-y-3">
               {personalInfo.publications.map((pub) => (
@@ -282,7 +285,7 @@ export default function ListPage() {
           <p className="font-label text-xs uppercase tracking-[0.25em] text-accent">
             Open to work
           </p>
-          <h2 className="mt-4 font-heading text-3xl font-semibold tracking-tight text-ink md:text-4xl">
+          <h2 className="mt-4 font-display text-3xl font-semibold tracking-tight text-ink md:text-4xl">
             Contact
           </h2>
           <p className="mx-auto mt-5 max-w-md text-sm leading-relaxed text-ink-soft">

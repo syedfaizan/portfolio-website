@@ -18,7 +18,7 @@ export function SiteNav() {
     { href: "/resume", label: "Resume" },
     { href: sectionHref("#projects"), label: "Projects" },
     { href: sectionHref("#resume"), label: "Experience" },
-    { href: "/blog", label: "Articles" },
+    { href: "/blog", label: "Notes" },
     { href: "/contact", label: "Contact" },
   ];
 
@@ -41,7 +41,7 @@ export function SiteNav() {
             className="h-8 w-8 rounded-sm"
             priority
           />
-          <span className="font-heading text-lg font-semibold tracking-tight text-ink transition-colors group-hover:text-accent">
+          <span className="font-display text-lg font-semibold tracking-tight text-ink transition-colors group-hover:text-accent">
             Syed Faizan<span className="text-accent">.</span>
           </span>
         </Link>
@@ -72,7 +72,7 @@ export function SiteNav() {
                 isActive("/blog") ? "text-ink" : "text-ink-soft"
               }`}
             >
-              Articles
+              Notes
             </Link>
             <Link
               href="/resume"

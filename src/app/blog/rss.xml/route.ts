@@ -1,9 +1,9 @@
 import { posts } from "@/lib/blog";
 import { SITE_URL } from "@/lib/site";
 
-const FEED_TITLE = "Syed Faizan — Articles";
+const FEED_TITLE = "Syed Faizan — Engineering notes";
 const FEED_DESCRIPTION =
-  "Articles on React, Next.js, TypeScript and frontend engineering.";
+  "Occasional engineering notes on React, Next.js, TypeScript and developer tooling.";
 
 function escapeXml(value: string): string {
   return value

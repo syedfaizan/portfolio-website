@@ -38,7 +38,7 @@ export async function generateMetadata({
 
   if (!post) {
     return {
-      title: "Article not found",
+      title: "Note not found",
       robots: { index: false, follow: false },
     };
   }
@@ -124,7 +124,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
       {
         "@type": "ListItem",
         position: 2,
-        name: "Articles",
+        name: "Engineering notes",
         item: `${SITE_URL}/blog`,
       },
       {
@@ -151,7 +151,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
         href="/blog"
         className="font-label text-xs uppercase tracking-[0.18em] text-muted transition-colors hover:text-accent"
       >
-        ← All articles
+        ← All notes
       </Link>
 
       <header className="mt-6">
@@ -171,7 +171,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
           ) : null}
         </div>
 
-        <h1 className="mt-4 font-heading text-3xl font-semibold tracking-tight text-ink sm:text-4xl">
+        <h1 className="mt-4 font-display text-3xl font-semibold tracking-tight text-ink sm:text-4xl">
           {post.title}
         </h1>
 
@@ -213,7 +213,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
 
         {newer || older ? (
           <nav
-            aria-label="More articles"
+            aria-label="More notes"
             className="mt-8 grid gap-3 sm:grid-cols-2"
           >
             {newer ? (

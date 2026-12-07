@@ -1,5 +1,3 @@
-import { ScreenshotPlaceholder } from "@/app/components/screenshot-placeholder";
-
 export const metadata = {
   title: "Running a local LLM from a 4 GB USB stick",
   description:
@@ -59,11 +57,18 @@ E:\
 └─ start-ollama.bat
 ```
 
-<ScreenshotPlaceholder
-  title="The drive after setup"
-  description="Windows Explorer showing ollama.exe, the lib folder, the models folder and start-ollama.bat in the root of the stick."
-  image="/blog/ollama-usb/drive-layout.png"
-/>
+<figure>
+  <img
+    src="/blog/ollama-usb/drive-layout.png"
+    alt="Windows Explorer showing ollama.exe, the lib folder, the models folder and start-ollama.bat in the root of a USB drive labelled OLLAMA."
+    width={1600}
+    height={900}
+  />
+  <figcaption>
+    The drive after setup: the portable build, a models folder and the launcher
+    at the root of the stick.
+  </figcaption>
+</figure>
 
 The plain `amd64` archive is the full, standalone build, and the safe choice for Intel/AMD CPUs and NVIDIA GPUs; it bundles CUDA libraries, which is why it is large. The `-rocm` asset is only a 257 MB overlay for AMD GPUs: its README says to extract it over the full archive, so it adds about 1 GB rather than replacing anything. On a 4 GB stick, skip the overlay.
 
@@ -168,11 +173,18 @@ Why the details matter:
 - The health check polls `/api/tags` instead of sleeping for a fixed number of seconds. On a slow stick the server can take a while to open the port; on a fast one you get your prompt immediately.
 - `start ... /min` gives the server its own minimised window. Close that window to stop the server; the chat window is only a client.
 
-<ScreenshotPlaceholder
-  title="First run"
-  description="The terminal after double-clicking start-ollama.bat: the server notice, the model prompt and a first answer."
-  image="/blog/ollama-usb/first-run.png"
-/>
+<figure>
+  <img
+    src="/blog/ollama-usb/first-run.png"
+    alt="Command Prompt after running start-ollama.bat, showing the server notice, the model prompt and a first answer."
+    width={1600}
+    height={900}
+  />
+  <figcaption>
+    First run: the launcher starts the server, waits for it to become ready and
+    drops straight into the model prompt.
+  </figcaption>
+</figure>
 
 ## 6. Use it
 
@@ -182,11 +194,18 @@ The first run needs the network to pull the model. After that, everything is on 
 
 To add a second model, run `ollama pull <model>` from a terminal that has `OLLAMA_MODELS` and `OLLAMA_HOST` set — the easiest option is a small `pull-model.bat` next to the launcher. Remember the 4 GB budget: with the app taking 2.25 GB, a second 1B model will not fit.
 
-<ScreenshotPlaceholder
-  title="Models on the stick"
-  description="ollama list output and the models folder in Explorer, showing blobs and manifests taking up most of the drive."
-  image="/blog/ollama-usb/models-folder.png"
-/>
+<figure>
+  <img
+    src="/blog/ollama-usb/models-folder.png"
+    alt="PowerShell showing ollama list and disk usage next to Windows Explorer showing the models folder with blobs and manifests."
+    width={1600}
+    height={1000}
+  />
+  <figcaption>
+    After the first pull: one model in the list, and most of the stick taken by
+    blobs and manifests.
+  </figcaption>
+</figure>
 
 ## Troubleshooting
 

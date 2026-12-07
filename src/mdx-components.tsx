@@ -4,19 +4,20 @@ import Link from "next/link";
 
 /**
  * Typography for MDX content. Kept here (rather than in a global `prose` class)
- * so the blog inherits the same flat editorial language as the rest of the
- * site: Georgia headings, ink-on-paper text and a single green accent.
+ * so the notes inherit the same flat editorial language as the rest of the
+ * site: Roboto with a pixel display accent, ink-on-paper text and a single
+ * green accent.
  */
 const components: MDXComponents = {
   h1: (props) => (
     <h1
-      className="mt-2 mb-5 font-heading text-3xl font-semibold tracking-tight text-ink sm:text-4xl"
+      className="mt-2 mb-5 font-display text-3xl font-semibold tracking-tight text-ink sm:text-4xl"
       {...props}
     />
   ),
   h2: (props) => (
     <h2
-      className="mt-12 mb-4 scroll-mt-24 font-heading text-2xl font-semibold tracking-tight text-ink"
+      className="mt-12 mb-4 scroll-mt-24 font-display text-2xl font-semibold tracking-tight text-ink"
       {...props}
     />
   ),
@@ -72,13 +73,13 @@ const components: MDXComponents = {
   hr: () => <hr className="my-10 border-line" />,
   code: (props) => (
     <code
-      className="rounded bg-[#f0ede6] px-1.5 py-0.5 font-label text-[0.85em] text-ink"
+      className="rounded bg-[#f0ede6] px-1.5 py-0.5 font-code text-[0.85em] text-ink"
       {...props}
     />
   ),
   pre: (props) => (
     <pre
-      className="my-6 overflow-x-auto rounded-xl border border-line bg-[#1c1917] p-4 font-label text-[13px] leading-6 text-[#f5f5f4] [&>code]:bg-transparent [&>code]:p-0 [&>code]:text-inherit"
+      className="my-6 overflow-x-auto rounded-xl border border-line bg-[#1c1917] p-4 font-code text-[13px] leading-6 text-[#f5f5f4] [&>code]:bg-transparent [&>code]:p-0 [&>code]:text-inherit"
       {...props}
     />
   ),

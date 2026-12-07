@@ -27,7 +27,7 @@ export default function ThankYouPage() {
       >
         ✓
       </span>
-      <h1 className="mt-6 font-heading text-4xl font-semibold tracking-tight text-ink md:text-5xl">
+      <h1 className="mt-6 font-display text-4xl font-semibold tracking-tight text-ink md:text-5xl">
         Message received
       </h1>
       <p className="mt-4 max-w-md text-sm leading-relaxed text-ink-soft">

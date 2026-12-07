@@ -78,7 +78,7 @@ export function OgImageCard() {
         >
           <div style={{ display: "flex" }}>syedfaizan.dev</div>
           <div style={{ display: "flex" }}>
-            11.5 years · Full-stack JavaScript
+            12 years · Full-stack JavaScript
           </div>
         </div>
       </div>

@@ -1,6 +1,8 @@
 @import "tailwindcss";
 
 @theme {
+  --font-sans: var(--font-roboto), ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --color-paper: #f7f6f2;
   --color-card: #ffffff;
   --color-line: #e5e1d8;
@@ -32,7 +34,7 @@
 
   body {
     @apply bg-paper text-stone-700 antialiased;
-    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-family: var(--font-sans);
     background-image:
       radial-gradient(55rem 40rem at 85% -5%, rgba(52, 211, 153, 0.1), transparent 60%),
       radial-gradient(45rem 35rem at -5% 25%, rgba(21, 128, 61, 0.08), transparent 55%),
@@ -70,11 +72,26 @@
 
 @layer components {
   /* Typography */
-  .font-heading {
-    font-family: Georgia, "Times New Roman", "Charter", "Bitstream Charter", serif;
+  /* Pixel display face — logo and top-level headings only, at large sizes. */
+  .font-display {
+    font-family: var(--font-display), var(--font-roboto), ui-sans-serif, system-ui,
+      sans-serif;
+    letter-spacing: 0;
   }
+  /* Section headings and card titles — clean grotesque, not the pixel face. */
+  .font-heading {
+    font-family: var(--font-sans);
+    letter-spacing: -0.005em;
+  }
+  /* Small uppercase UI labels, dates, chips and meta. */
   .font-label {
-    font-family: ui-monospace, "SF Mono", "Cascadia Mono", "Segoe UI Mono", Menlo, Consolas, monospace;
+    font-family: var(--font-sans);
+    font-weight: 500;
+  }
+  /* Monospace is reserved for code and tables. */
+  .font-code {
+    font-family: ui-monospace, "SF Mono", "Cascadia Mono", "Segoe UI Mono", Menlo,
+      Consolas, monospace;
   }
 
   /* Flat surfaces — no blur, no glass */

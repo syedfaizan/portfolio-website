@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" xml:space="preserve">
+
+<defs>
+  <filter id="shadow" x="-15%" y="-15%" width="130%" height="140%">
+    <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#0f172a" flood-opacity="0.16"/>
+  </filter>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#166534"/>
+    <stop offset="0.55" stop-color="#16a34a"/>
+    <stop offset="1" stop-color="#34d399"/>
+  </linearGradient>
+</defs>
+  <rect width="1600" height="900" fill="#e9edf3"/>
+  <g filter="url(#shadow)">
+    <rect x="70" y="50" width="1460" height="800" rx="16" fill="#ffffff" stroke="#d8dee7"/>
+    <path d="M70 66a16 16 0 0 1 16-16h1428a16 16 0 0 1 16 16v50H70z" fill="#f5f7fa"/>
+    <line x1="70" y1="116" x2="1530" y2="116" stroke="#e3e8ef"/>
+
+
+  <g transform="translate(100 72)">
+    <path d="M0 3.5A3.5 3.5 0 0 1 3.5 0h10.2l4.2 4.4h17.1A3.5 3.5 0 0 1 38.5 7.9v21.6A3.5 3.5 0 0 1 35 33H3.5A3.5 3.5 0 0 1 0 29.5z" fill="#f6c453"/>
+    <path d="M0 9.4h38.5v20.1A3.5 3.5 0 0 1 35 33H3.5A3.5 3.5 0 0 1 0 29.5z" fill="#ffd977"/>
+    <path d="M0 9.4h38.5" stroke="#e0a92f" stroke-width="1.2"/>
+  </g>
+    <text x="156" y="99" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="20" font-weight="600" fill="#1f2937">OLLAMA (E:)</text>
+
+  <g stroke="#4b5563" stroke-width="1.6" fill="none">
+    <path d="M1454 82h12"/>
+    <rect x="1478" y="77" width="11" height="11" rx="1.5"/>
+    <path d="M1506 78l10 10M1516 78l-10 10"/>
+  </g>
+
+    <!-- Navigation -->
+    <rect x="70" y="116" width="1460" height="72" fill="#fbfcfe"/>
+    <g stroke="#4b5563" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M108 144l-9 8 9 8M99 152h14"/>
+      <path d="M154 144l9 8-9 8M163 152h-14"/>
+      <path d="M192 160l8-8 8 8M200 152v16"/>
+      <path d="M246 144a9 9 0 1 1-2.6 6.4M246 144v7h-7"/>
+    </g>
+    <rect x="280" y="132" width="920" height="40" rx="20" fill="#ffffff" stroke="#d8dee7"/>
+    <text x="306" y="158" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" fill="#6b7280">This PC</text>
+    <path d="M376 150l5 4-5 4" stroke="#9ca3af" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="392" y="158" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" fill="#111827">OLLAMA (E:)</text>
+    <rect x="1230" y="132" width="260" height="40" rx="20" fill="#ffffff" stroke="#d8dee7"/>
+    <circle cx="1256" cy="151" r="6" stroke="#9ca3af" stroke-width="1.8" fill="none"/>
+    <path d="M1261 156l5 5" stroke="#9ca3af" stroke-width="1.8" stroke-linecap="round"/>
+    <text x="1276" y="157" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" fill="#9ca3af">Search OLLAMA (E:)</text>
+
+    <!-- Command bar -->
+    <rect x="70" y="188" width="1460" height="52" fill="#f7f9fc"/>
+    <line x1="70" y1="240" x2="1530" y2="240" stroke="#e3e8ef"/>
+    <text x="104" y="221" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" fill="#374151"><tspan fill="#16a34a" font-weight="700">+</tspan>  New</text>
+    <text x="204" y="221" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" fill="#374151">↕  Sort</text>
+    <text x="304" y="221" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" fill="#374151">▤  View</text>
+    <text x="404" y="221" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" fill="#374151">⋯</text>
+
+    <!-- Column header -->
+    <rect x="70" y="240" width="1460" height="44" fill="#fbfcfd"/>
+    <line x1="70" y1="284" x2="1530" y2="284" stroke="#e3e8ef"/>
+    <text x="116" y="268" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" letter-spacing="1.2" fill="#6b7280">NAME</text>
+    <text x="720" y="268" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" letter-spacing="1.2" fill="#6b7280">DATE MODIFIED</text>
+    <text x="1010" y="268" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" letter-spacing="1.2" fill="#6b7280">TYPE</text>
+    <text x="1330" y="268" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" letter-spacing="1.2" fill="#6b7280">SIZE</text>
+
+    <!-- Rows -->
+    <g font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" fill="#1f2937">
+
+  <g transform="translate(112 312)">
+    <path d="M0 3.5A3.5 3.5 0 0 1 3.5 0h10.2l4.2 4.4h17.1A3.5 3.5 0 0 1 38.5 7.9v21.6A3.5 3.5 0 0 1 35 33H3.5A3.5 3.5 0 0 1 0 29.5z" fill="#f6c453"/>
+    <path d="M0 9.4h38.5v20.1A3.5 3.5 0 0 1 35 33H3.5A3.5 3.5 0 0 1 0 29.5z" fill="#ffd977"/>
+    <path d="M0 9.4h38.5" stroke="#e0a92f" stroke-width="1.2"/>
+  </g>
+      <text x="166" y="339">lib</text>
+      <text x="720" y="339" fill="#4b5563">12/04/2026 10:12 PM</text>
+      <text x="1010" y="339" fill="#4b5563">File folder</text>
+      <text x="1330" y="339" fill="#4b5563">2.10 GB</text>
+      <line x1="112" y1="378" x2="1490" y2="378" stroke="#eef1f5"/>
+
+
+  <g transform="translate(112 408)">
+    <path d="M0 3.5A3.5 3.5 0 0 1 3.5 0h10.2l4.2 4.4h17.1A3.5 3.5 0 0 1 38.5 7.9v21.6A3.5 3.5 0 0 1 35 33H3.5A3.5 3.5 0 0 1 0 29.5z" fill="#f6c453"/>
+    <path d="M0 9.4h38.5v20.1A3.5 3.5 0 0 1 35 33H3.5A3.5 3.5 0 0 1 0 29.5z" fill="#ffd977"/>
+    <path d="M0 9.4h38.5" stroke="#e0a92f" stroke-width="1.2"/>
+  </g>
+      <text x="166" y="435">models</text>
+      <text x="720" y="435" fill="#4b5563">12/04/2026 10:19 PM</text>
+      <text x="1010" y="435" fill="#4b5563">File folder</text>
+      <text x="1330" y="435" fill="#4b5563">1.24 GB</text>
+      <line x1="112" y1="474" x2="1490" y2="474" stroke="#eef1f5"/>
+
+
+  <g transform="translate(112 504)">
+    <rect width="36" height="36" rx="7" fill="#2f6fed"/>
+    <rect x="7" y="9" width="22" height="18" rx="3" fill="#ffffff" opacity="0.95"/>
+    <path d="M7 14h22" stroke="#2f6fed" stroke-width="2"/>
+    <circle cx="11" cy="11.5" r="1.2" fill="#2f6fed"/>
+  </g>
+      <text x="166" y="531">ollama.exe</text>
+      <text x="720" y="531" fill="#4b5563">12/03/2026 09:41 PM</text>
+      <text x="1010" y="531" fill="#4b5563">Application</text>
+      <text x="1330" y="531" fill="#4b5563">34,816 KB</text>
+      <line x1="112" y1="570" x2="1490" y2="570" stroke="#eef1f5"/>
+
+      <rect x="86" y="580" width="1418" height="86" rx="8" fill="#e8f2ff"/>
+      <rect x="86" y="580" width="4" height="86" rx="2" fill="#2563eb"/>
+
+  <g transform="translate(112 604)">
+    <path d="M6 2h17l7 7v23a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3V5a3 3 0 0 1 3-3z" fill="#ffffff" stroke="#c8d0dc"/>
+    <path d="M23 2v7h7" fill="#e7edf5" stroke="#c8d0dc"/>
+    <rect x="7" y="17" width="19" height="11" rx="2" fill="#1f2937"/>
+    <text x="16.5" y="25.4" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="7.5" fill="#4ade80" text-anchor="middle">&gt;_</text>
+  </g>
+      <text x="166" y="627" font-weight="600">start-ollama.bat</text>
+      <text x="720" y="627" fill="#4b5563">12/04/2026 10:15 PM</text>
+      <text x="1010" y="627" fill="#4b5563">Windows Batch File</text>
+      <text x="1330" y="627" fill="#4b5563">2 KB</text>
+    </g>
+
+    <!-- Status bar -->
+    <line x1="70" y1="806" x2="1530" y2="806" stroke="#e3e8ef"/>
+    <text x="104" y="833" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" fill="#4b5563">4 items</text>
+    <text x="188" y="833" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" fill="#9ca3af">|</text>
+    <text x="210" y="833" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" fill="#4b5563">1 item selected</text>
+    <rect x="1230" y="822" width="180" height="8" rx="4" fill="#e5e7eb"/>
+    <rect x="1230" y="822" width="160" height="8" rx="4" fill="url(#accent)"/>
+    <text x="1422" y="833" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" fill="#4b5563">410 MB free of 3.72 GB</text>
+  </g>
+</svg>

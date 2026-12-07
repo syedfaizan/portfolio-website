@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" xml:space="preserve">
+
+<defs>
+  <filter id="shadow" x="-15%" y="-15%" width="130%" height="140%">
+    <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#0f172a" flood-opacity="0.16"/>
+  </filter>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#166534"/>
+    <stop offset="0.55" stop-color="#16a34a"/>
+    <stop offset="1" stop-color="#34d399"/>
+  </linearGradient>
+</defs>
+  <rect width="1600" height="900" fill="#e9edf3"/>
+  <g filter="url(#shadow)">
+    <rect x="70" y="50" width="1460" height="800" rx="14" fill="#0b0f14"/>
+    <path d="M70 64a14 14 0 0 1 14-14h1432a14 14 0 0 1 14 14v50H70z" fill="#1b1b1b"/>
+    <line x1="70" y1="114" x2="1530" y2="114" stroke="#2a2a2a"/>
+
+    <rect x="98" y="72" width="34" height="24" rx="5" fill="#12351f"/>
+    <text x="115" y="89" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="13" fill="#4ade80" text-anchor="middle">&gt;_</text>
+    <text x="150" y="90" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="17" fill="#d1d5db">Command Prompt — start-ollama.bat</text>
+
+  <g stroke="#9ca3af" stroke-width="1.6" fill="none">
+    <path d="M1454 82h12"/>
+    <rect x="1478" y="77" width="11" height="11" rx="1.5"/>
+    <path d="M1506 78l10 10M1516 78l-10 10"/>
+  </g>
+
+    <g font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="24">
+      <text x="120" y="190" fill="#e5e7eb"><tspan fill="#9ca3af">E:\&gt;</tspan>start-ollama.bat</text>
+
+      <text x="120" y="270" fill="#9ca3af">Starting Ollama from "E:\" ...</text>
+      <text x="120" y="312" fill="#4ade80">Ollama is running on 127.0.0.1:11435</text>
+      <text x="120" y="354" fill="#4ade80">Models: E:\models</text>
+
+      <text x="120" y="436" fill="#22d3ee">&gt;&gt;&gt; </text>
+      <text x="190" y="436" fill="#e5e7eb">Write a one-line commit message for a new /health endpoint.</text>
+
+      <text x="120" y="510" fill="#d1d5db">Add a /health endpoint for load balancer checks</text>
+
+      <text x="120" y="584" fill="#22d3ee">&gt;&gt;&gt; </text>
+      <text x="190" y="584" fill="#e5e7eb">/bye</text>
+
+      <text x="120" y="658" fill="#9ca3af">E:\&gt;pause</text>
+      <text x="120" y="700" fill="#9ca3af">Press any key to continue . . .</text>
+    </g>
+  </g>
+</svg>

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Bitcount_Grid_Double, Roboto } from "next/font/google";
 import Link from "next/link";
 import "./globals.css";
 import personalInfo from "./personal-info.json";
@@ -8,9 +9,24 @@ import { SiteNav } from "./components/site-nav";
 import { StickyCta } from "./components/sticky-cta";
 import { SITE_URL } from "@/lib/site";
 
+const displayFont = Bitcount_Grid_Double({
+  subsets: ["latin"],
+  variable: "--font-display",
+  display: "swap",
+  fallback: ["Roboto", "sans-serif"],
+  adjustFontFallback: false,
+});
+
+const bodyFont = Roboto({
+  subsets: ["latin"],
+  style: ["normal", "italic"],
+  variable: "--font-roboto",
+  display: "swap",
+});
+
 const siteTitle = `${personalInfo.name} — Technical Lead | React, Next.js, Node.js`;
 const siteDescription =
-  "Technical Lead with 11.5 years of experience building web applications with React.js, Next.js, TypeScript and Node.js.";
+  "Technical Lead with 12 years of experience building web applications with React.js, Next.js, TypeScript and Node.js.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -81,7 +97,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="scroll-smooth">
+    <html
+      lang="en"
+      className={`scroll-smooth ${displayFont.variable} ${bodyFont.variable}`}
+      data-scroll-behavior="smooth"
+    >
       <body className="min-h-screen bg-paper text-stone-700 antialiased">
         <script
           type="application/ld+json"
@@ -119,7 +139,7 @@ export default function RootLayout({
                   Email
                 </a>
                 <Link href="/blog" className="transition-colors hover:text-accent">
-                  Articles
+                  Notes
                 </Link>
                 <Link href="/resume" className="transition-colors hover:text-accent">
                   Resume
