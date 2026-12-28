@@ -3,6 +3,9 @@ import Link from "next/link";
 import personalInfo from "./personal-info.json";
 import { SocialLinks } from "./components/social-links";
 import { SITE_URL } from "@/lib/site";
+import SplitText from "@/components/react-bits/SplitText";
+import SpotlightCard from "@/components/react-bits/SpotlightCard";
+import DotGrid from "@/components/react-bits/DotGrid";
 
 const description =
   "Syed Faizan is a Technical Lead with 12 years of experience building production web platforms with React, Next.js, TypeScript and Node.js. Selected work, experience and contact.";
@@ -73,16 +76,42 @@ export default function HomePage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }}
       />
 
-      <section className="grid gap-10 md:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)] md:items-start md:gap-12">
+      <section className="relative isolate grid gap-10 md:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)] md:items-start md:gap-12">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 -z-10 [mask-image:radial-gradient(ellipse_75%_90%_at_30%_20%,#000_55%,transparent_100%)]"
+        >
+          <DotGrid
+            dotSize={4}
+            gap={22}
+            baseColor="#cfc9bc"
+            activeColor="#15803d"
+            proximity={130}
+            glow={0.35}
+            swell={0.5}
+            stretch={0.35}
+            intro={true}
+            clickShock={false}
+            opacity={0.55}
+          />
+        </div>
         <div>
           <p className="font-label inline-flex items-center gap-2 text-[11px] text-ink-soft">
             <span className="h-1.5 w-1.5 bg-accent" />
             Syed Faizan · Technical Lead
           </p>
 
-          <h1 className="mt-6 max-w-2xl font-display text-4xl font-semibold leading-[1.08] tracking-tight text-ink sm:text-5xl">
-            Commerce and media platforms, built to stay up.
-          </h1>
+          <SplitText
+            tag="h1"
+            text="Commerce and media platforms, built to stay up."
+            className="mt-6 max-w-2xl font-display text-4xl font-semibold leading-[1.08] tracking-tight text-ink sm:text-5xl"
+            splitType="words"
+            delay={45}
+            duration={0.55}
+            trigger="load"
+            effect="rise"
+            textAlign="left"
+          />
 
           <p className="mt-6 max-w-2xl text-[15px] leading-7 text-ink-soft md:text-base">
             12 years with React, Next.js, TypeScript and Node.js, building
@@ -171,7 +200,18 @@ export default function HomePage() {
 
         <div className="mt-6 grid gap-4 md:grid-cols-3">
           {capabilities.map((capability) => (
-            <article key={capability.number} className="panel p-6">
+            <SpotlightCard
+              key={capability.number}
+              theme="light"
+              spotlightColor="#15803d"
+              intensity={0.07}
+              spotlightSize={220}
+              softness={0.85}
+              borderGlow={0.5}
+              flare={false}
+              grain={0}
+              style={{ borderRadius: "1rem", padding: "1.5rem", boxShadow: "0 1px 2px rgba(28, 25, 23, 0.05)" }}
+            >
               <p className="font-label text-[10px] text-muted">
                 {capability.number}
               </p>
@@ -181,7 +221,7 @@ export default function HomePage() {
               <p className="mt-2 text-sm leading-relaxed text-ink-soft">
                 {capability.description}
               </p>
-            </article>
+            </SpotlightCard>
           ))}
         </div>
       </section>
