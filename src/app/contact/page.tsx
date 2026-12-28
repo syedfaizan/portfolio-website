@@ -22,12 +22,8 @@ export default function ContactPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-12 sm:px-6 md:py-16">
       <div className="panel relative p-6 sm:p-10">
-        <span
-          aria-hidden
-          className="gradient-green absolute inset-x-0 top-0 h-[3px] rounded-t-[15px]"
-        />
 
-        <p className="font-label inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.22em] text-ink-soft">
+        <p className="font-label inline-flex items-center gap-2 text-[11px] text-ink-soft">
           <span className="h-1.5 w-1.5 bg-accent" />
           Open to new roles
         </p>
@@ -46,7 +42,7 @@ export default function ContactPage() {
 
       <dl className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-3">
         <div className="panel p-5">
-          <dt className="font-label text-[11px] uppercase tracking-[0.18em] text-muted">
+          <dt className="font-label text-[11px] text-muted">
             Email
           </dt>
           <dd className="mt-1">
@@ -59,7 +55,7 @@ export default function ContactPage() {
           </dd>
         </div>
         <div className="panel p-5">
-          <dt className="font-label text-[11px] uppercase tracking-[0.18em] text-muted">
+          <dt className="font-label text-[11px] text-muted">
             Phone
           </dt>
           <dd className="mt-1">
@@ -72,7 +68,7 @@ export default function ContactPage() {
           </dd>
         </div>
         <div className="panel p-5">
-          <dt className="font-label text-[11px] uppercase tracking-[0.18em] text-muted">
+          <dt className="font-label text-[11px] text-muted">
             Location
           </dt>
           <dd className="mt-1 text-sm font-medium text-ink">

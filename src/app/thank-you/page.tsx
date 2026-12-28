@@ -23,7 +23,7 @@ export default function ThankYouPage() {
     <div className="mx-auto flex max-w-2xl flex-col items-center px-4 py-20 text-center sm:px-6 md:py-28">
       <span
         aria-hidden
-        className="gradient-green flex h-14 w-14 items-center justify-center rounded-full text-2xl text-white"
+        className="bg-ink flex h-14 w-14 items-center justify-center rounded-full text-2xl text-paper"
       >
         ✓
       </span>

@@ -75,17 +75,13 @@ export default function HomePage() {
 
       <section className="grid gap-10 md:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)] md:items-start md:gap-12">
         <div>
-          <p className="font-label inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.22em] text-ink-soft">
+          <p className="font-label inline-flex items-center gap-2 text-[11px] text-ink-soft">
             <span className="h-1.5 w-1.5 bg-accent" />
             Syed Faizan · Technical Lead
           </p>
 
           <h1 className="mt-6 max-w-2xl font-display text-4xl font-semibold leading-[1.08] tracking-tight text-ink sm:text-5xl">
-            I build web platforms that{" "}
-            <span className="text-gradient-green italic">
-              hold up in production
-            </span>
-            .
+            Commerce and media platforms, built to stay up.
           </h1>
 
           <p className="mt-6 max-w-2xl text-[15px] leading-7 text-ink-soft md:text-base">
@@ -119,24 +115,24 @@ export default function HomePage() {
         </div>
 
         <aside className="panel p-6 md:mt-1">
-          <p className="font-label text-[11px] uppercase tracking-[0.2em] text-accent">
+          <p className="font-label text-[11px] text-muted">
             Currently
           </p>
           <dl className="mt-4 space-y-4 text-sm">
             <div>
-              <dt className="font-label text-[10px] uppercase tracking-wide text-muted">
+              <dt className="font-label text-[10px] text-muted">
                 Role
               </dt>
               <dd className="mt-0.5 text-ink">Technical Lead (React) at NuLogic</dd>
             </div>
             <div>
-              <dt className="font-label text-[10px] uppercase tracking-wide text-muted">
+              <dt className="font-label text-[10px] text-muted">
                 Location
               </dt>
               <dd className="mt-0.5 text-ink">{personalInfo.location}</dd>
             </div>
             <div>
-              <dt className="font-label text-[10px] uppercase tracking-wide text-muted">
+              <dt className="font-label text-[10px] text-muted">
                 Focus
               </dt>
               <dd className="mt-0.5 text-ink">
@@ -144,7 +140,7 @@ export default function HomePage() {
               </dd>
             </div>
             <div>
-              <dt className="font-label text-[10px] uppercase tracking-wide text-muted">
+              <dt className="font-label text-[10px] text-muted">
                 Status
               </dt>
               <dd className="mt-0.5 text-ink">
@@ -165,10 +161,10 @@ export default function HomePage() {
 
       <section className="mt-16 border-t border-line pt-10 md:mt-20">
         <div className="max-w-2xl">
-          <p className="font-label text-[11px] uppercase tracking-[0.22em] text-accent">
+          <p className="font-label text-[11px] text-muted">
             What I do
           </p>
-          <h2 className="mt-2 font-display text-2xl font-semibold tracking-tight text-ink sm:text-3xl">
+          <h2 className="mt-2 font-heading text-2xl font-semibold tracking-tight text-ink sm:text-3xl">
             Product engineering, end to end
           </h2>
         </div>
@@ -176,7 +172,7 @@ export default function HomePage() {
         <div className="mt-6 grid gap-4 md:grid-cols-3">
           {capabilities.map((capability) => (
             <article key={capability.number} className="panel p-6">
-              <p className="font-label text-[10px] uppercase tracking-[0.2em] text-muted">
+              <p className="font-label text-[10px] text-muted">
                 {capability.number}
               </p>
               <h3 className="mt-3 font-heading text-lg font-semibold tracking-tight text-ink">
@@ -193,10 +189,10 @@ export default function HomePage() {
       <section className="mt-16 border-t border-line pt-10 md:mt-20">
         <div className="flex flex-wrap items-end justify-between gap-3">
           <div>
-            <p className="font-label text-[11px] uppercase tracking-[0.22em] text-accent">
+            <p className="font-label text-[11px] text-muted">
               Work
             </p>
-            <h2 className="mt-2 font-display text-2xl font-semibold tracking-tight text-ink sm:text-3xl">
+            <h2 className="mt-2 font-heading text-2xl font-semibold tracking-tight text-ink sm:text-3xl">
               Selected projects
             </h2>
           </div>
@@ -213,7 +209,7 @@ export default function HomePage() {
             <h3 className="font-heading text-xl font-semibold tracking-tight text-ink">
               {featuredProject.title}
             </h3>
-            <span className="gradient-green shrink-0 rounded-md px-2 py-0.5 font-label text-[10px] uppercase tracking-wide text-white">
+            <span className="chip shrink-0 rounded-md px-2 py-0.5 font-label text-[11px]">
               Featured
             </span>
           </div>
@@ -224,7 +220,7 @@ export default function HomePage() {
             {featuredProject.tags.map((tag) => (
               <span
                 key={tag}
-                className="chip font-label rounded-md px-2.5 py-1 text-[11px] uppercase tracking-wide"
+                className="chip font-label rounded-md px-2.5 py-1 text-[11px]"
               >
                 {tag}
               </span>
@@ -255,7 +251,7 @@ export default function HomePage() {
                 {project.tags.slice(0, 4).map((tag) => (
                   <span
                     key={tag}
-                    className="chip font-label rounded-md px-2 py-0.5 text-[11px] uppercase tracking-wide"
+                    className="chip font-label rounded-md px-2 py-0.5 text-[11px]"
                   >
                     {tag}
                   </span>
@@ -269,10 +265,10 @@ export default function HomePage() {
       <section className="mt-16 border-t border-line pt-10 md:mt-20">
         <div className="grid gap-8 md:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] md:gap-12">
           <div>
-            <p className="font-label text-[11px] uppercase tracking-[0.22em] text-accent">
+            <p className="font-label text-[11px] text-muted">
               Experience
             </p>
-            <h2 className="mt-2 font-display text-2xl font-semibold tracking-tight text-ink sm:text-3xl">
+            <h2 className="mt-2 font-heading text-2xl font-semibold tracking-tight text-ink sm:text-3xl">
               Recent roles
             </h2>
 
@@ -281,7 +277,7 @@ export default function HomePage() {
                 <li key={`${job.role}-${job.period}`} className="panel p-5">
                   <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
                     <p className="text-sm font-semibold text-ink">{job.role}</p>
-                    <span className="font-label text-[10px] uppercase tracking-wide text-muted">
+                    <span className="font-label text-[10px] text-muted">
                       {job.period}
                     </span>
                   </div>
@@ -304,17 +300,17 @@ export default function HomePage() {
           </div>
 
           <div>
-            <p className="font-label text-[11px] uppercase tracking-[0.22em] text-accent">
+            <p className="font-label text-[11px] text-muted">
               Toolkit
             </p>
-            <h2 className="mt-2 font-display text-2xl font-semibold tracking-tight text-ink sm:text-3xl">
+            <h2 className="mt-2 font-heading text-2xl font-semibold tracking-tight text-ink sm:text-3xl">
               Core stack
             </h2>
 
             <div className="mt-6 space-y-4">
               {personalInfo.skills.map((group) => (
                 <div key={group.category}>
-                  <p className="mb-2 text-[11px] font-semibold uppercase tracking-wide text-ink-soft">
+                  <p className="mb-2 text-[11px] font-semibold text-ink-soft">
                     {group.category}
                   </p>
                   <div className="flex flex-wrap gap-1.5">
@@ -336,14 +332,10 @@ export default function HomePage() {
 
       <section className="mt-16 border-t border-line pt-10 md:mt-20">
         <div className="panel relative p-8 text-center sm:p-12">
-          <span
-            aria-hidden
-            className="gradient-green absolute inset-x-0 top-0 h-[3px] rounded-t-[15px]"
-          />
-          <p className="font-label text-xs uppercase tracking-[0.25em] text-accent">
+          <p className="font-label text-xs text-muted">
             Open to work
           </p>
-          <h2 className="mt-4 font-display text-2xl font-semibold tracking-tight text-ink sm:text-3xl">
+          <h2 className="mt-4 font-heading text-2xl font-semibold tracking-tight text-ink sm:text-3xl">
             Let&apos;s build something reliable.
           </h2>
           <p className="mx-auto mt-4 max-w-lg text-sm leading-relaxed text-ink-soft">

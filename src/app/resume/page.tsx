@@ -59,14 +59,14 @@ export default function ResumePage() {
       <div className="grid grid-cols-1 gap-5 md:grid-cols-6">
         {/* Hero */}
         <section className="panel p-8 md:col-span-4 md:p-10">
-          <p className="font-label inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.22em] text-ink-soft">
+          <p className="font-label inline-flex items-center gap-2 text-[11px] text-ink-soft">
             <span className="h-1.5 w-1.5 bg-accent" />
             Open to new roles
           </p>
           <h1 className="mt-6 font-display text-3xl font-semibold tracking-tight text-ink md:text-4xl">
             {personalInfo.name}
           </h1>
-          <p className="mt-2 font-label text-sm uppercase tracking-wide text-gradient-green">
+          <p className="mt-2 font-label text-sm text-ink-soft">
             Technical Lead · React.js · Node.js · TypeScript
           </p>
           <p className="mt-5 text-sm leading-relaxed text-ink-soft">
@@ -110,7 +110,7 @@ export default function ResumePage() {
             <p className="font-heading text-lg font-semibold text-ink">
               {personalInfo.name}
             </p>
-            <p className="mt-1 font-label text-[11px] uppercase tracking-wide text-muted">
+            <p className="mt-1 font-label text-[11px] text-muted">
               Technical Lead · Bengaluru, India
             </p>
           </div>
@@ -118,7 +118,7 @@ export default function ResumePage() {
 
         {/* About */}
         <section id="about" className="panel p-8 md:col-span-4">
-          <p className="font-label text-xs uppercase tracking-[0.25em] text-accent">
+          <p className="font-label text-xs text-muted">
             About
           </p>
           <p className="mt-4 text-sm leading-relaxed text-ink-soft">
@@ -136,7 +136,7 @@ export default function ResumePage() {
             {personalInfo.softSkills.map((skill) => (
               <span
                 key={skill}
-                className="chip font-label rounded-md px-2.5 py-1 text-[11px] uppercase tracking-wide"
+                className="chip font-label rounded-md px-2.5 py-1 text-[11px]"
               >
                 {skill}
               </span>
@@ -146,13 +146,13 @@ export default function ResumePage() {
 
         {/* Quick facts */}
         <div className="panel p-8 md:col-span-2">
-          <p className="font-label text-xs uppercase tracking-[0.25em] text-accent">
+          <p className="font-label text-xs text-muted">
             Quick facts
           </p>
           <ul className="mt-4 space-y-3">
             {facts.map((fact) => (
               <li key={fact.label} className="text-sm">
-                <p className="font-label text-[11px] uppercase tracking-wide text-muted">
+                <p className="font-label text-[11px] text-muted">
                   {fact.label}
                 </p>
                 {fact.href ? (
@@ -172,13 +172,13 @@ export default function ResumePage() {
 
         {/* Tech stack */}
         <div className="panel p-8 md:col-span-2">
-          <p className="font-label text-xs uppercase tracking-[0.25em] text-accent">
+          <p className="font-label text-xs text-muted">
             Tech stack
           </p>
           <div className="mt-4 space-y-4">
             {personalInfo.skills.map((group) => (
               <div key={group.category}>
-                <p className="mb-1.5 text-[11px] font-semibold uppercase tracking-wide text-ink-soft">
+                <p className="mb-1.5 text-[11px] font-semibold text-ink-soft">
                   {group.category}
                 </p>
                 <div className="flex flex-wrap gap-1">
@@ -199,7 +199,7 @@ export default function ResumePage() {
         {/* Projects */}
         <section id="projects" className="md:col-span-4">
           <div className="mb-4 flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
-            <p className="font-label text-xs uppercase tracking-[0.25em] text-accent">
+            <p className="font-label text-xs text-muted">
               Selected projects
             </p>
             <Link
@@ -216,7 +216,7 @@ export default function ResumePage() {
                 <h3 className="font-heading text-xl font-semibold tracking-tight text-ink">
                   {featured.title}
                 </h3>
-                <span className="gradient-green shrink-0 rounded-md px-2 py-0.5 font-label text-[10px] uppercase tracking-wide text-white">
+                <span className="chip shrink-0 rounded-md px-2 py-0.5 font-label text-[11px]">
                   Featured
                 </span>
               </div>
@@ -227,7 +227,7 @@ export default function ResumePage() {
                 {featured.tags.map((tag) => (
                   <span
                     key={tag}
-                    className="chip font-label rounded-md px-2.5 py-1 text-[11px] uppercase tracking-wide"
+                    className="chip font-label rounded-md px-2.5 py-1 text-[11px]"
                   >
                     {tag}
                   </span>
@@ -261,7 +261,7 @@ export default function ResumePage() {
                   {project.tags.slice(0, 4).map((tag) => (
                     <span
                       key={tag}
-                      className="chip font-label rounded-md px-2 py-0.5 text-[11px] uppercase tracking-wide"
+                      className="chip font-label rounded-md px-2 py-0.5 text-[11px]"
                     >
                       {tag}
                     </span>
@@ -275,7 +275,7 @@ export default function ResumePage() {
         {/* Experience */}
         <section id="resume" className="md:col-span-4">
           <div className="mb-4">
-            <p className="font-label text-xs uppercase tracking-[0.25em] text-accent">
+            <p className="font-label text-xs text-muted">
               Work history
             </p>
             <h2 className="mt-2 font-heading text-2xl font-semibold tracking-tight text-ink">
@@ -319,12 +319,12 @@ export default function ResumePage() {
 
         {/* Education & Publications */}
         <div className="panel p-8 md:col-span-2">
-          <p className="font-label text-xs uppercase tracking-[0.25em] text-accent">
+          <p className="font-label text-xs text-muted">
             Background
           </p>
           {personalInfo.education.map((edu) => (
             <div key={edu.degree} className="mt-4">
-              <p className="font-label text-[11px] uppercase tracking-wide text-muted">
+              <p className="font-label text-[11px] text-muted">
                 Education
               </p>
               <p className="mt-1 text-sm font-semibold text-ink">
@@ -336,7 +336,7 @@ export default function ResumePage() {
             </div>
           ))}
           <div className="mt-5 border-t border-line pt-5">
-            <p className="font-label text-[11px] uppercase tracking-wide text-muted">
+            <p className="font-label text-[11px] text-muted">
               Research &amp; recognition
             </p>
             <ul className="mt-2 space-y-2">
@@ -357,14 +357,10 @@ export default function ResumePage() {
           id="contact"
           className="panel relative p-10 text-center md:col-span-6 md:p-14"
         >
-          <span
-            aria-hidden
-            className="gradient-green absolute inset-x-0 top-0 h-[3px] rounded-t-[15px]"
-          />
-          <p className="font-label text-xs uppercase tracking-[0.25em] text-accent">
+          <p className="font-label text-xs text-muted">
             Open to work
           </p>
-          <h2 className="mt-4 font-display text-3xl font-semibold tracking-tight text-ink md:text-4xl">
+          <h2 className="mt-4 font-heading text-3xl font-semibold tracking-tight text-ink md:text-4xl">
             Contact
           </h2>
           <p className="mx-auto mt-4 max-w-md text-sm leading-relaxed text-ink-soft">

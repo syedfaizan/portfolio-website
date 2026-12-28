@@ -59,10 +59,10 @@ export default function BlogIndexPage() {
       />
 
       <header className="max-w-2xl">
-        <p className="font-label text-xs uppercase tracking-[0.25em] text-accent">
+        <p className="font-label text-xs text-muted">
           Notes
         </p>
-        <h1 className="mt-4 font-display text-3xl font-semibold tracking-tight text-ink sm:text-4xl">
+        <h1 className="mt-4 font-heading text-3xl font-semibold tracking-tight text-ink sm:text-4xl">
           Engineering notes
         </h1>
         <p className="mt-4 text-[15px] leading-7 text-ink-soft">
@@ -80,7 +80,7 @@ export default function BlogIndexPage() {
           {posts.map((post) => (
             <li key={post.slug}>
               <article className="panel panel-hover p-6 md:p-8">
-                <div className="flex flex-wrap items-center gap-x-3 gap-y-1 font-label text-[11px] uppercase tracking-[0.18em] text-muted">
+                <div className="flex flex-wrap items-center gap-x-3 gap-y-1 font-label text-[11px] text-muted">
                   <time dateTime={post.date}>{formatPostDate(post.date)}</time>
                   {post.readingTime ? (
                     <>
@@ -108,7 +108,7 @@ export default function BlogIndexPage() {
                     {(post.tags ?? []).map((tag) => (
                       <li
                         key={tag}
-                        className="chip rounded-full px-2.5 py-0.5 font-label text-[10px] uppercase tracking-wide"
+                        className="chip rounded-full px-2.5 py-0.5 font-label text-[11px]"
                       >
                         {tag}
                       </li>

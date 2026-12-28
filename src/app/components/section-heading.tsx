@@ -9,13 +9,13 @@ export function SectionHeading({
 }) {
   return (
     <div className={className}>
-      <p className="font-label text-xs uppercase tracking-[0.25em] text-accent">
+      <p className="font-label text-xs text-muted">
         {eyebrow}
       </p>
-      <h2 className="mt-3 font-display text-3xl font-semibold tracking-tight text-ink md:text-4xl">
+      <h2 className="mt-3 font-heading text-3xl font-semibold tracking-tight text-ink md:text-4xl">
         {title}
       </h2>
-      <div className="rule-green mt-6 h-[3px] w-12" />
+      <div className="bg-line-strong mt-6 h-px w-12" />
     </div>
   );
 }

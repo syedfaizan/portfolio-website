@@ -41,13 +41,13 @@ export default function ListPage() {
       {/* Hero */}
       <section className="mx-auto max-w-5xl px-6">
         <div className="max-w-3xl">
-          <p className="font-label inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.22em] text-ink-soft">
+          <p className="font-label inline-flex items-center gap-2 text-[11px] text-ink-soft">
             <span className="h-1.5 w-1.5 bg-accent" />
             Open to new roles
           </p>
           <h1 className="mt-7 font-display text-4xl font-semibold leading-[1.1] tracking-tight text-ink sm:text-5xl md:text-6xl">
             Technical Lead building{" "}
-            <span className="text-gradient-green italic">web platforms</span>.
+            web platforms.
           </h1>
           <p className="mt-6 max-w-2xl text-base leading-relaxed text-ink-soft md:text-lg">
             12 years building web platforms with React.js, Next.js, TypeScript
@@ -94,14 +94,14 @@ export default function ListPage() {
             </p>
 
             <div className="mt-7 border-t border-line pt-6">
-              <p className="font-label text-[11px] uppercase tracking-[0.18em] text-muted">
+              <p className="font-label text-[11px] text-muted">
                 Strengths
               </p>
               <div className="mt-3 flex flex-wrap gap-2">
                 {personalInfo.softSkills.map((skill) => (
                   <span
                     key={skill}
-                    className="chip font-label rounded-md px-2.5 py-1 text-[11px] uppercase tracking-wide"
+                    className="chip font-label rounded-md px-2.5 py-1 text-[11px]"
                   >
                     {skill}
                   </span>
@@ -111,7 +111,7 @@ export default function ListPage() {
           </div>
 
           <div className="panel p-8 lg:col-span-2">
-            <p className="font-label text-[11px] uppercase tracking-[0.18em] text-muted">
+            <p className="font-label text-[11px] text-muted">
               Tech stack
             </p>
             <div className="mt-5 space-y-5">
@@ -162,7 +162,7 @@ export default function ListPage() {
                 {project.tags.map((tag) => (
                   <span
                     key={tag}
-                    className="chip font-label rounded-md px-2.5 py-1 text-[11px] uppercase tracking-wide"
+                    className="chip font-label rounded-md px-2.5 py-1 text-[11px]"
                   >
                     {tag}
                   </span>
@@ -237,7 +237,7 @@ export default function ListPage() {
         />
         <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2">
           <div className="panel p-7">
-            <p className="font-label text-[11px] uppercase tracking-[0.18em] text-muted">
+            <p className="font-label text-[11px] text-muted">
               Education
             </p>
             <div className="mt-4 space-y-5">
@@ -258,7 +258,7 @@ export default function ListPage() {
           </div>
 
           <div className="panel p-7">
-            <p className="font-label text-[11px] uppercase tracking-[0.18em] text-muted">
+            <p className="font-label text-[11px] text-muted">
               Research &amp; recognition
             </p>
             <ul className="mt-4 space-y-3">
@@ -278,14 +278,10 @@ export default function ListPage() {
       {/* Contact */}
       <section id="contact" className="mx-auto max-w-4xl scroll-mt-24 px-6">
         <div className="panel relative p-10 text-center md:p-14">
-          <span
-            aria-hidden
-            className="gradient-green absolute inset-x-0 top-0 h-[3px] rounded-t-[15px]"
-          />
-          <p className="font-label text-xs uppercase tracking-[0.25em] text-accent">
+          <p className="font-label text-xs text-muted">
             Open to work
           </p>
-          <h2 className="mt-4 font-display text-3xl font-semibold tracking-tight text-ink md:text-4xl">
+          <h2 className="mt-4 font-heading text-3xl font-semibold tracking-tight text-ink md:text-4xl">
             Contact
           </h2>
           <p className="mx-auto mt-5 max-w-md text-sm leading-relaxed text-ink-soft">

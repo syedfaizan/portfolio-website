@@ -149,13 +149,13 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
 
       <Link
         href="/blog"
-        className="font-label text-xs uppercase tracking-[0.18em] text-muted transition-colors hover:text-accent"
+        className="font-label text-xs text-muted transition-colors hover:text-accent"
       >
         ← All notes
       </Link>
 
       <header className="mt-6">
-        <div className="flex flex-wrap items-center gap-x-3 gap-y-1 font-label text-[11px] uppercase tracking-[0.18em] text-muted">
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-1 font-label text-[11px] text-muted">
           <time dateTime={post.date}>{formatPostDate(post.date)}</time>
           {post.readingTime ? (
             <>
@@ -184,7 +184,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             {(post.tags ?? []).map((tag) => (
               <li
                 key={tag}
-                className="chip rounded-full px-2.5 py-0.5 font-label text-[10px] uppercase tracking-wide"
+                className="chip rounded-full px-2.5 py-0.5 font-label text-[10px]"
               >
                 {tag}
               </li>
@@ -221,7 +221,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                 href={`/blog/${newer.slug}`}
                 className="panel panel-hover p-5"
               >
-                <span className="font-label text-[10px] uppercase tracking-[0.18em] text-muted">
+                <span className="font-label text-[10px] text-muted">
                   ← Newer
                 </span>
                 <span className="mt-1 block font-heading text-base font-semibold text-ink">
@@ -237,7 +237,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                 href={`/blog/${older.slug}`}
                 className="panel panel-hover p-5 sm:text-right"
               >
-                <span className="font-label text-[10px] uppercase tracking-[0.18em] text-muted">
+                <span className="font-label text-[10px] text-muted">
                   Older →
                 </span>
                 <span className="mt-1 block font-heading text-base font-semibold text-ink">

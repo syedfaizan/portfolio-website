@@ -18,8 +18,7 @@ export function OgImageCard() {
         style={{
           height: 10,
           width: "100%",
-          backgroundImage:
-            "linear-gradient(120deg, #166534 0%, #15803d 45%, #34d399 100%)",
+          background: "#15803d",
         }}
       />
 

@@ -11,13 +11,13 @@ import Link from "next/link";
 const components: MDXComponents = {
   h1: (props) => (
     <h1
-      className="mt-2 mb-5 font-display text-3xl font-semibold tracking-tight text-ink sm:text-4xl"
+      className="mt-2 mb-5 font-heading text-3xl font-semibold tracking-tight text-ink sm:text-4xl"
       {...props}
     />
   ),
   h2: (props) => (
     <h2
-      className="mt-12 mb-4 scroll-mt-24 font-display text-2xl font-semibold tracking-tight text-ink"
+      className="mt-12 mb-4 scroll-mt-24 font-heading text-2xl font-semibold tracking-tight text-ink"
       {...props}
     />
   ),
@@ -93,7 +93,7 @@ const components: MDXComponents = {
   ),
   th: (props) => (
     <th
-      className="border-b border-line-strong px-3 py-2 font-label text-[11px] uppercase tracking-wide text-ink"
+      className="border-b border-line-strong px-3 py-2 font-label text-[11px] text-ink"
       {...props}
     />
   ),
@@ -111,7 +111,7 @@ const components: MDXComponents = {
   figure: (props) => <figure className="my-6" {...props} />,
   figcaption: (props) => (
     <figcaption
-      className="mt-2 text-center font-label text-[11px] uppercase tracking-wide text-muted"
+      className="mt-2 text-center font-label text-[11px] text-muted"
       {...props}
     />
   ),

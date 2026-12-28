@@ -19,7 +19,7 @@ export function ScreenshotPlaceholder({
   return (
     <figure className="my-8 overflow-hidden rounded-xl border border-dashed border-line-strong bg-card">
       <div className="flex min-h-48 flex-col items-center justify-center gap-2 px-6 py-10 text-center">
-        <span className="font-label text-[10px] uppercase tracking-[0.22em] text-muted">
+        <span className="font-label text-[10px] text-muted">
           Screenshot placeholder
         </span>
         <p className="font-heading text-lg font-semibold text-ink">{title}</p>
@@ -27,7 +27,7 @@ export function ScreenshotPlaceholder({
           {description}
         </p>
       </div>
-      <figcaption className="border-t border-dashed border-line px-4 py-3 text-center font-label text-[10px] uppercase tracking-wide text-muted">
+      <figcaption className="border-t border-dashed border-line px-4 py-3 text-center font-label text-[10px] text-muted">
         Replace with <code className="text-ink normal-case">{image}</code> · 1600 px wide
       </figcaption>
     </figure>

@@ -115,7 +115,7 @@ export function ContactForm() {
         <div>
           <label
             htmlFor="contact-name"
-            className="font-label text-[11px] uppercase tracking-[0.18em] text-muted"
+            className="font-label text-[11px] text-muted"
           >
             Name <span className="text-accent">*</span>
           </label>
@@ -149,7 +149,7 @@ export function ContactForm() {
         <div>
           <label
             htmlFor="contact-email"
-            className="font-label text-[11px] uppercase tracking-[0.18em] text-muted"
+            className="font-label text-[11px] text-muted"
           >
             Email <span className="text-accent">*</span>
           </label>
@@ -184,7 +184,7 @@ export function ContactForm() {
       <div className="mt-4">
         <label
           htmlFor="contact-company"
-          className="font-label text-[11px] uppercase tracking-[0.18em] text-muted"
+          className="font-label text-[11px] text-muted"
         >
           Company or project <span className="text-muted">(optional)</span>
         </label>
@@ -202,7 +202,7 @@ export function ContactForm() {
       <div className="mt-4">
         <label
           htmlFor="contact-message"
-          className="font-label text-[11px] uppercase tracking-[0.18em] text-muted"
+          className="font-label text-[11px] text-muted"
         >
           Message <span className="text-accent">*</span>
         </label>

@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 export default function NotFound() {
   return (
     <div className="mx-auto flex max-w-2xl flex-col items-center px-4 py-20 text-center sm:px-6 md:py-28">
-      <p className="font-label text-xs uppercase tracking-[0.25em] text-accent">
+      <p className="font-label text-xs text-muted">
         404
       </p>
       <h1 className="mt-4 font-display text-4xl font-semibold tracking-tight text-ink md:text-5xl">

@@ -14,7 +14,7 @@ export function StickyCta() {
     <div className="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-paper/95 backdrop-blur md:hidden">
       <div className="mx-auto flex max-w-5xl items-center gap-3 px-4 pb-[calc(0.5rem+env(safe-area-inset-bottom))] pt-2">
         <div className="min-w-0 flex-1">
-          <p className="truncate font-label text-[10px] uppercase tracking-[0.18em] text-accent">
+          <p className="truncate font-label text-[10px] text-accent">
             Open to work
           </p>
           <p className="truncate text-xs text-ink-soft">
